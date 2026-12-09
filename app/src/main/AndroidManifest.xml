@@ -22,7 +22,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.HKTaxiHelper">
 
-        <!-- Enables smooth continuity across Samsung Galaxy Z Fold cover & inner screens -->
         <meta-data
             android:name="android.allow_multiple_resumed_activities"
             android:value="true" />
@@ -39,7 +38,6 @@
             </intent-filter>
         </activity>
 
-        <!-- Dedicated Landscape Driver Card Activity that survives fold/unfold transitions cleanly -->
         <activity
             android:name=".DriverCardActivity"
             android:exported="false"

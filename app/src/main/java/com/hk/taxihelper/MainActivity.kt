@@ -92,7 +92,6 @@ fun HKDirectoryScreen(embeddedLocations: List<HKLocation>) {
     val isCompactCoverScreen = screenWidthDp < 380
     val isUnfoldedLargeScreen = screenWidthDp >= 600
 
-    // Observe Jetpack WindowManager folding state in real time when folding/unfolding
     var foldingFeature by remember { mutableStateOf<FoldingFeature?>(null) }
     LaunchedEffect(context) {
         val activity = context as? ComponentActivity ?: return@LaunchedEffect
@@ -116,10 +115,10 @@ fun HKDirectoryScreen(embeddedLocations: List<HKLocation>) {
     val categories = listOf(
         "All",
         "Hotels",
-        "Restaurants & Cafes",
-        "Attractions",
         "Stations & Transit",
+        "Attractions",
         "Malls",
+        "Restaurants & Cafes",
         "Streets & Markets",
         "Hospitals & Emergency",
         "Venues & Campuses",
@@ -226,7 +225,7 @@ fun HKDirectoryScreen(embeddedLocations: List<HKLocation>) {
                     modifier = Modifier.fillMaxWidth(),
                     placeholder = {
                         Text(
-                            text = if (isCompactCoverScreen) "Search hotels, cafes, MTR..." else "Search hotels, restaurants, cafes, MTR, malls, hospitals...",
+                            text = if (isCompactCoverScreen) "Search hotels, Tung Chung, MTR..." else "Search hotels, Tung Chung, restaurants, MTR, malls, hospitals...",
                             fontSize = if (isCompactCoverScreen) 13.sp else 14.sp,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
@@ -307,7 +306,6 @@ fun HKDirectoryScreen(embeddedLocations: List<HKLocation>) {
             }
         }
     ) { paddingValues ->
-        // Automatically switches to 2 columns on unfolded Fold inner screen (>= 600dp) and 1 column on cover/standard phone
         val columnCount = if (isUnfoldedLargeScreen) 2 else 1
 
         LazyVerticalGrid(

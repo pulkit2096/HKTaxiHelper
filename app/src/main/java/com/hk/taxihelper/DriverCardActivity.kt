@@ -88,8 +88,6 @@ fun DriverCardScreen(
     val configuration = LocalConfiguration.current
     val screenWidthDp = configuration.screenWidthDp
     val screenHeightDp = configuration.screenHeightDp
-
-    // Unfolded Fold inner screen in landscape has tall height (>= 550dp), whereas outer cover screen has compact height (~340-390dp)
     val isUnfoldedInnerScreen = screenHeightDp >= 520
 
     var themeMode by remember { mutableIntStateOf(0) }
@@ -110,7 +108,6 @@ fun DriverCardScreen(
         else -> Color(0xFFE2E8F0)
     }
 
-    // Proportional font sizing that adapts to BOTH Fold outer cover screen and huge Fold inner screen
     val baseScale = if (isUnfoldedInnerScreen) 1.38f else (screenWidthDp / 800f).coerceIn(0.85f, 1.15f)
     val rawFontSp = when {
         zhName.length <= 6 -> 84f
