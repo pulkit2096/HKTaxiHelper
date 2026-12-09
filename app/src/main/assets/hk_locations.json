@@ -1,0 +1,2834 @@
+[
+  {
+    "name": "Tim Ho Wan (Sham Shui Po Main Branch)",
+    "zh": "添好運點心專門店（深水埗福榮街總店）",
+    "sub": "Sham Shui Po · Michelin Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗福榮街添好運"
+  },
+  {
+    "name": "Tim Ho Wan (Olympian City / West Kowloon)",
+    "zh": "添好運點心專門店（奧海城店）",
+    "sub": "Tai Kok Tsui · Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去大角咀奧海城二期"
+  },
+  {
+    "name": "Luk Yu Tea House",
+    "zh": "陸羽茶室（中環士丹利街）",
+    "sub": "Central · Historic Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環士丹利街陸羽茶室"
+  },
+  {
+    "name": "Lin Heung Lau (Central)",
+    "zh": "蓮香樓（中環威靈頓街）",
+    "sub": "Central · Traditional Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街蓮香樓"
+  },
+  {
+    "name": "Maxim's Palace (City Hall)",
+    "zh": "美心皇宮（中環大會堂）",
+    "sub": "Central · Trolley Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環愛丁堡廣場大會堂低座"
+  },
+  {
+    "name": "One Dim Sum (Prince Edward)",
+    "zh": "一點心（太子運動場道）",
+    "sub": "Prince Edward · Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去太子運動場道一點心"
+  },
+  {
+    "name": "DimDimSum (Mong Kok / Jordan)",
+    "zh": "點點心點心專門店（旺角通菜街）",
+    "sub": "Mong Kok · Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角通菜街點點心"
+  },
+  {
+    "name": "Lung King Heen (Four Seasons Hotel)",
+    "zh": "龍景軒（中環四季酒店）",
+    "sub": "Central · Cantonese Fine Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環四季酒店龍景軒"
+  },
+  {
+    "name": "Tin Lung Heen (The Ritz-Carlton)",
+    "zh": "天龍軒（九龍站麗思卡爾頓酒店）",
+    "sub": "West Kowloon · Cantonese Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站麗思卡爾頓酒店"
+  },
+  {
+    "name": "Yan Toh Heen / Lai Ching Heen (Regent HK)",
+    "zh": "麗晶軒（尖沙咀香港麗晶酒店）",
+    "sub": "Tsim Sha Tsui · Cantonese Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀香港麗晶酒店"
+  },
+  {
+    "name": "The Chairman",
+    "zh": "大班樓（中環威靈頓街）",
+    "sub": "Central · Cantonese Fine Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街198號大班樓"
+  },
+  {
+    "name": "Yung Kee Restaurant",
+    "zh": "鏞記酒家（中環威靈頓街）",
+    "sub": "Central · Roast Goose",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街鏞記酒家"
+  },
+  {
+    "name": "Kam's Roast Goose",
+    "zh": "甘牌燒鵝（灣仔軒尼詩道）",
+    "sub": "Wan Chai · Michelin Roast Goose",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔軒尼詩道甘牌燒鵝"
+  },
+  {
+    "name": "Yat Lok Roast Goose",
+    "zh": "一樂燒鵝（中環士丹利街）",
+    "sub": "Central · Michelin Roast Goose",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環士丹利街一樂燒鵝"
+  },
+  {
+    "name": "Yung's Tangerine Peel Roast Goose",
+    "zh": "鏞鏞·藝嚐館 / 陳皮燒鵝（尖沙咀K11）",
+    "sub": "Tsim Sha Tsui · Roast Goose",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀K11 MUSEA"
+  },
+  {
+    "name": "Australia Dairy Company",
+    "zh": "澳洲牛奶公司（佐敦白加士街）",
+    "sub": "Jordan · Cha Chaan Teng",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦白加士街澳洲牛奶公司"
+  },
+  {
+    "name": "Yee Shun Milk Company (Jordan / Causeway Bay)",
+    "zh": "港澳義順牛奶公司（佐敦庇利金街）",
+    "sub": "Jordan · Steamed Milk & Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦庇利金街義順牛奶公司"
+  },
+  {
+    "name": "Kam Wah Cafe & Cake Shop",
+    "zh": "金華冰廳（太子弼街）",
+    "sub": "Prince Edward · Famous Pineapple Bun",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去太子弼街金華冰廳"
+  },
+  {
+    "name": "Lan Fong Yuen (Central Main Shop)",
+    "zh": "蘭芳園（中環結志街總店）",
+    "sub": "Central · Silk Stocking Milk Tea",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環結志街蘭芳園"
+  },
+  {
+    "name": "Tsui Wah Restaurant (Central / TST)",
+    "zh": "翠華餐廳（中環威靈頓街）",
+    "sub": "Central · Cha Chaan Teng",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街翠華餐廳"
+  },
+  {
+    "name": "Capital Cafe (Wan Chai)",
+    "zh": "華星冰室（灣仔克街）",
+    "sub": "Wan Chai · Cha Chaan Teng",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔克街華星冰室"
+  },
+  {
+    "name": "Cheung Hing Coffee Shop",
+    "zh": "祥興咖啡室（跑馬地奕蔭街）",
+    "sub": "Happy Valley · Retro Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去跑馬地奕蔭街祥興咖啡室"
+  },
+  {
+    "name": "Mido Cafe",
+    "zh": "美都餐室（油麻地廟街）",
+    "sub": "Yau Ma Tei · Heritage Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去油麻地廟街美都餐室"
+  },
+  {
+    "name": "Tai Cheong Bakery (Central Lyndhurst Terrace)",
+    "zh": "泰昌餅家（中環擺花街總店）",
+    "sub": "Central · Famous Egg Tarts",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環擺花街泰昌餅家"
+  },
+  {
+    "name": "Bakehouse (Wan Chai / TST / Central)",
+    "zh": "Bakehouse 烘焙店（灣仔大王東街）",
+    "sub": "Wan Chai · Sourdough Egg Tarts",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔大王東街Bakehouse"
+  },
+  {
+    "name": "Hashtag B (Causeway Bay / TST)",
+    "zh": "Hashtag B 烘焙店（銅鑼灣利園山道）",
+    "sub": "Causeway Bay · Napoleon Tart",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣利園山道Hashtag B"
+  },
+  {
+    "name": "Mak's Noodle (Central Wellington St)",
+    "zh": "麥奀雲吞麵世家（中環威靈頓街）",
+    "sub": "Central · Wonton Noodles",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街麥奀雲吞麵"
+  },
+  {
+    "name": "Tsim Chai Kee Noodle",
+    "zh": "沾仔記（中環威靈頓街）",
+    "sub": "Central · Michelin Wonton Noodles",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街沾仔記"
+  },
+  {
+    "name": "Kau Kee Food Cafe (Beef Brisket)",
+    "zh": "九記牛腩（中環歌賦街）",
+    "sub": "Central · Beef Brisket Noodles",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環歌賦街九記牛腩"
+  },
+  {
+    "name": "Sister Wah Beef Brisket",
+    "zh": "華姐清湯腩（天后電氣道）",
+    "sub": "Tin Hau · Michelin Beef Brisket",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去天后電氣道華姐清湯腩"
+  },
+  {
+    "name": "Sing Heung Yuen (Tomato Noodles)",
+    "zh": "勝香園（中環美輪街大排檔）",
+    "sub": "Central · Dai Pai Dong",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環美輪街勝香園"
+  },
+  {
+    "name": "Oisa / Kwan Kee Claypot Rice",
+    "zh": "坤記煲仔小菜（西環皇后大道西）",
+    "sub": "Sai Ying Pun · Claypot Rice",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去西環皇后大道西坤記煲仔飯"
+  },
+  {
+    "name": "Temple Street Spicy Crab / Dai Pai Dong",
+    "zh": "廟街大排檔 / 興記煲仔飯（油麻地）",
+    "sub": "Yau Ma Tei · Claypot Rice & Seafood",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去油麻地廟街興記煲仔飯"
+  },
+  {
+    "name": "Under Bridge Spicy Crab (Wan Chai)",
+    "zh": "橋底辣蟹（灣仔謝斐道）",
+    "sub": "Wan Chai · Typhoon Shelter Crab",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔謝斐道橋底辣蟹"
+  },
+  {
+    "name": "Hee Kee Fried Crab Expert",
+    "zh": "喜記避風塘炒辣蟹（灣仔謝斐道）",
+    "sub": "Wan Chai · Typhoon Shelter Crab",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔謝斐道喜記炒辣蟹"
+  },
+  {
+    "name": "Tung Po Kitchen (North Point)",
+    "zh": "東寶小館（北角渣華道）",
+    "sub": "North Point · Cantonese Dai Pai Dong",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去北角渣華道市政大廈東寶小館"
+  },
+  {
+    "name": "Cheung Hing Kee Shanghai Pan Fried Buns",
+    "zh": "祥興記上海生煎包（尖沙咀樂道）",
+    "sub": "Tsim Sha Tsui · Michelin Street Food",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀樂道祥興記生煎包"
+  },
+  {
+    "name": "Kai Kai Dessert (Jordan)",
+    "zh": "佳佳甜品（佐敦寧波街）",
+    "sub": "Jordan · Michelin Cantonese Dessert",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦寧波街佳佳甜品"
+  },
+  {
+    "name": "Yee Shun / Hui Lau Shan / Auntie Sweet",
+    "zh": "甜姨姨私房甜品（天后清風街）",
+    "sub": "Tin Hau · Hong Kong Desserts",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去天后清風街甜姨姨"
+  },
+  {
+    "name": "Mammy Pancake (Tsim Sha Tsui / Causeway Bay)",
+    "zh": "媽咪雞蛋仔（尖沙咀加拿分道）",
+    "sub": "Tsim Sha Tsui · Michelin Egg Waffles",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀加拿分道媽咪雞蛋仔"
+  },
+  {
+    "name": "Kung Wo Beancurd Factory",
+    "zh": "公和荳品廠（深水埗北河街）",
+    "sub": "Sham Shui Po · Tofu Pudding",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗北河街公和荳品廠"
+  },
+  {
+    "name": "Lau Sum Kee Noodle",
+    "zh": "劉森記麵家（深水埗桂林街）",
+    "sub": "Sham Shui Po · Bamboo Pole Noodles",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗桂林街劉森記麵家"
+  },
+  {
+    "name": "Ichiran Ramen (Causeway Bay / TST)",
+    "zh": "一蘭拉麵（銅鑼灣謝斐道）",
+    "sub": "Causeway Bay · 24hr Ramen",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣謝斐道一蘭拉麵"
+  },
+  {
+    "name": "Halfway Coffee (Sheung Wan)",
+    "zh": "Halfway Coffee 半路咖啡（上環摩羅上街）",
+    "sub": "Sheung Wan · Specialty Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去上環摩羅上街半路咖啡"
+  },
+  {
+    "name": "The Cupping Room (Central / Harbour City)",
+    "zh": "Cupping Room 精品咖啡（中環閣麟街）",
+    "sub": "Central · Specialty Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環閣麟街Cupping Room"
+  },
+  {
+    "name": "Elephant Grounds (Starstreet / Causeway Bay)",
+    "zh": "Elephant Grounds 咖啡店（灣仔星街）",
+    "sub": "Wan Chai · Brunch & Coffee",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔永豐街Elephant Grounds"
+  },
+  {
+    "name": "NOC Coffee Co. (Gough Street / TST)",
+    "zh": "NOC 咖啡店（中環歌賦街）",
+    "sub": "Central · Specialty Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環歌賦街NOC咖啡店"
+  },
+  {
+    "name": "Arabica % (Star Ferry / K11 MUSEA / Kennedy Town)",
+    "zh": "% Arabica 咖啡（尖沙咀天星碼頭）",
+    "sub": "Tsim Sha Tsui · Harbourfront Coffee",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀天星碼頭"
+  },
+  {
+    "name": "Fineprint (SoHo / Sai Ying Pun)",
+    "zh": "Fineprint 咖啡店（中環卑利街）",
+    "sub": "Central · Australian Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環卑利街Fineprint"
+  },
+  {
+    "name": "Blue Bottle Coffee (Central Lyndhurst Terrace)",
+    "zh": "Blue Bottle 藍瓶咖啡（中環擺花街）",
+    "sub": "Central · Specialty Cafe",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環擺花街Blue Bottle咖啡"
+  },
+  {
+    "name": "Ozone Bar (The Ritz-Carlton 118/F)",
+    "zh": "Ozone 頂樓酒吧（環球貿易廣場118樓）",
+    "sub": "West Kowloon · Highest Rooftop Bar",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站環球貿易廣場麗思卡爾頓酒店"
+  },
+  {
+    "name": "Aqua (H Zentre Tsim Sha Tsui)",
+    "zh": "Aqua 景觀餐廳酒吧（尖沙咀中間道H Zentre）",
+    "sub": "Tsim Sha Tsui · Harbour View Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀中間道H Zentre"
+  },
+  {
+    "name": "Hutong (H Zentre Tsim Sha Tsui)",
+    "zh": "胡同餐廳（尖沙咀中間道H Zentre）",
+    "sub": "Tsim Sha Tsui · Northern Chinese Dining",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀中間道H Zentre"
+  },
+  {
+    "name": "Chuen Kee Seafood Restaurant (Sai Kung)",
+    "zh": "全記海鮮菜館（西貢海傍街）",
+    "sub": "Sai Kung · Waterfront Seafood",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Red / Green",
+    "note": "唔該去西貢海傍街全記海鮮酒家"
+  },
+  {
+    "name": "Rainbow Seafood Restaurant (Lamma Pier / Ferry)",
+    "zh": "天虹海鮮酒家（中環九號碼頭接駁船）",
+    "sub": "Central Pier 9 · Lamma Ferry",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環九號碼頭"
+  },
+  {
+    "name": "Gaylord Indian Restaurant (Tsim Sha Tsui)",
+    "zh": "Gaylord 印度餐廳（尖沙咀北京道）",
+    "sub": "Tsim Sha Tsui · Indian Cuisine",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀北京道樂道交界"
+  },
+  {
+    "name": "Woodlands Indian Vegetarian Restaurant",
+    "zh": "活蘭印度素食餐廳（尖沙咀麼地道）",
+    "sub": "Tsim Sha Tsui East · Indian Vegetarian",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道活蘭印度素食"
+  },
+  {
+    "name": "Branto Indian Veg Food (Tsim Sha Tsui)",
+    "zh": "Branto 印度素食（尖沙咀樂道）",
+    "sub": "Tsim Sha Tsui · Indian Vegetarian",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀樂道Branto印度素食"
+  },
+  {
+    "name": "Ebeneezer's Kebabs & Pizzeria (Central / TST)",
+    "zh": "Ebeneezer's 清真烤肉（中環蘭桂坊 / 尖沙咀）",
+    "sub": "Central · Halal Food",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去中環荷李活道蘭桂坊"
+  },
+  {
+    "name": "Islamic Centre Canteen (Wan Chai)",
+    "zh": "愛群清真飯堂（灣仔愛群道林士德伊斯蘭中心）",
+    "sub": "Wan Chai · Halal Dim Sum",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔愛群道伊斯蘭中心"
+  },
+  {
+    "name": "Queen Mary Hospital (Pok Fu Lam)",
+    "zh": "瑪麗醫院（薄扶林道）",
+    "sub": "Pok Fu Lam · Major Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去薄扶林道瑪麗醫院急症室"
+  },
+  {
+    "name": "Queen Elizabeth Hospital (Jordan / King's Park)",
+    "zh": "伊利沙伯醫院（佐敦加士居道）",
+    "sub": "Jordan · Major Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦加士居道伊利沙伯醫院急症室"
+  },
+  {
+    "name": "Hong Kong Sanatorium & Hospital (Happy Valley)",
+    "zh": "養和醫院（跑馬地山村道）",
+    "sub": "Happy Valley · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去跑馬地山村道養和醫院"
+  },
+  {
+    "name": "Matilda International Hospital (The Peak)",
+    "zh": "明德國際醫院（山頂加列山道）",
+    "sub": "The Peak · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去山頂加列山道明德國際醫院"
+  },
+  {
+    "name": "Gleneagles Hospital Hong Kong (Wong Chuk Hang)",
+    "zh": "港怡醫院（黃竹坑南風徑）",
+    "sub": "Wong Chuk Hang · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去黃竹坑南風徑港怡醫院"
+  },
+  {
+    "name": "Ruttonjee Hospital (Wan Chai)",
+    "zh": "律敦治醫院（灣仔皇后大道東）",
+    "sub": "Wan Chai · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔皇后大道東律敦治醫院"
+  },
+  {
+    "name": "St. Paul's Hospital (Causeway Bay)",
+    "zh": "聖保祿醫院（銅鑼灣東院道）",
+    "sub": "Causeway Bay · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣東院道聖保祿醫院"
+  },
+  {
+    "name": "Canossa Hospital (Mid-Levels)",
+    "zh": "嘉諾撒醫院（半山舊山頂道）",
+    "sub": "Mid-Levels · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去半山舊山頂道嘉諾撒醫院"
+  },
+  {
+    "name": "Hong Kong Adventist Hospital (Stubbs Road)",
+    "zh": "香港港安醫院（司徒拔道）",
+    "sub": "Wan Chai Gap · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去司徒拔道香港港安醫院"
+  },
+  {
+    "name": "Pamela Youde Nethersole Eastern Hospital (Chai Wan)",
+    "zh": "東區尤德夫人那打素醫院（柴灣樂民道）",
+    "sub": "Chai Wan · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去柴灣樂民道東區醫院急症室"
+  },
+  {
+    "name": "Kwong Wah Hospital (Yau Ma Tei)",
+    "zh": "廣華醫院（油麻地窩打老道）",
+    "sub": "Yau Ma Tei · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去油麻地窩打老道廣華醫院急症室"
+  },
+  {
+    "name": "St. Teresa's Hospital (Kowloon City)",
+    "zh": "聖德肋撒醫院 / 法國醫院（太子道西）",
+    "sub": "Kowloon City · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去太子道西聖德肋撒醫院"
+  },
+  {
+    "name": "Hong Kong Baptist Hospital (Kowloon Tong)",
+    "zh": "香港浸信會醫院（九龍塘窩打老道）",
+    "sub": "Kowloon Tong · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍塘窩打老道浸會醫院"
+  },
+  {
+    "name": "Princess Margaret Hospital (Lai Chi Kok)",
+    "zh": "瑪嘉烈醫院（荔枝角瑪嘉烈醫院道）",
+    "sub": "Lai Chi Kok · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去荔枝角瑪嘉烈醫院急症室"
+  },
+  {
+    "name": "United Christian Hospital (Kwun Tong)",
+    "zh": "基督教聯合醫院（觀塘協和街）",
+    "sub": "Kwun Tong · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Urban Red",
+    "note": "唔該去觀塘協和街聯合醫院急症室"
+  },
+  {
+    "name": "Prince of Wales Hospital (Sha Tin)",
+    "zh": "威爾斯親王醫院（沙田銀城街）",
+    "sub": "Sha Tin · Public Hospital (A&E)",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田銀城街威爾斯親王醫院"
+  },
+  {
+    "name": "Union Hospital (Tai Wai)",
+    "zh": "仁安醫院（大圍富健街）",
+    "sub": "Tai Wai · Private Hospital",
+    "cat": "Hospitals & Emergency",
+    "taxi": "Red / Green",
+    "note": "唔該去大圍富健街仁安醫院"
+  },
+  {
+    "name": "North Lantau Hospital (Tung Chung)",
+    "zh": "北大嶼山醫院（東涌松仁路）",
+    "sub": "Tung Chung · Airport / Lantau A&E",
+    "cat": "Hospitals & Emergency",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌松仁路北大嶼山醫院"
+  },
+  {
+    "name": "Hong Kong Convention and Exhibition Centre (HKCEC)",
+    "zh": "香港會議展覽中心（灣仔會展）",
+    "sub": "Wan Chai · Convention Centre",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔港灣道會展中心入口"
+  },
+  {
+    "name": "International Commerce Centre (ICC)",
+    "zh": "環球貿易廣場（ICC 九龍站）",
+    "sub": "West Kowloon · Skyscraper & Offices",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站環球貿易廣場落客區"
+  },
+  {
+    "name": "Two International Finance Centre (Two ifc)",
+    "zh": "國際金融中心二期（中環）",
+    "sub": "Central · Financial Hub",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去中環金融街國際金融中心二期"
+  },
+  {
+    "name": "Cyberport (Pok Fu Lam)",
+    "zh": "數碼港（薄扶林數碼港道）",
+    "sub": "Pok Fu Lam · Tech Campus & Arcade",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去薄扶林數碼港商場落客區"
+  },
+  {
+    "name": "Hong Kong Science Park (Pak Shek Kok)",
+    "zh": "香港科學園（白石角）",
+    "sub": "Sha Tin / Tai Po · Tech Park",
+    "cat": "Venues & Campuses",
+    "taxi": "Red / Green",
+    "note": "唔該去白石角香港科學園"
+  },
+  {
+    "name": "Central Government Offices (Tamar / Admiralty)",
+    "zh": "政府總部（金鐘添馬添美道）",
+    "sub": "Admiralty · Government HQ",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘添美道政府總部"
+  },
+  {
+    "name": "Consulate General of India (Admiralty United Centre)",
+    "zh": "印度駐香港總領事館（金鐘統一中心）",
+    "sub": "Admiralty · 95 Queensway",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘道統一中心"
+  },
+  {
+    "name": "Consulate General of the United States (Central)",
+    "zh": "美國駐港澳總領事館（中環花園道26號）",
+    "sub": "Central · 26 Garden Rd",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去中環花園道美國領事館"
+  },
+  {
+    "name": "British Consulate-General Hong Kong (Admiralty)",
+    "zh": "英國駐香港總領事館（金鐘法院道1號）",
+    "sub": "Admiralty · 1 Supreme Court Rd",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘法院道英國領事館"
+  },
+  {
+    "name": "The University of Hong Kong (HKU Main Campus)",
+    "zh": "香港大學（薄扶林道本部大樓）",
+    "sub": "Pok Fu Lam · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去薄扶林道香港大學西閘"
+  },
+  {
+    "name": "The Chinese University of Hong Kong (CUHK)",
+    "zh": "香港中文大學（沙田馬料水）",
+    "sub": "Sha Tin · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田香港中文大學正門"
+  },
+  {
+    "name": "Hong Kong University of Science and Technology (HKUST)",
+    "zh": "香港科技大學（清水灣）",
+    "sub": "Clear Water Bay · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Red / Green",
+    "note": "唔該去清水灣香港科技大學正門"
+  },
+  {
+    "name": "The Hong Kong Polytechnic University (PolyU)",
+    "zh": "香港理工大學（紅磡育才道）",
+    "sub": "Hung Hom · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去紅磡暢運道香港理工大學"
+  },
+  {
+    "name": "City University of Hong Kong (CityU)",
+    "zh": "香港城市大學（九龍塘達之路）",
+    "sub": "Kowloon Tong · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍塘達之路香港城市大學"
+  },
+  {
+    "name": "Hong Kong Baptist University (HKBU)",
+    "zh": "香港浸會大學（九龍塘窩打老道）",
+    "sub": "Kowloon Tong · University",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍塘窩打老道香港浸會大學"
+  },
+  {
+    "name": "Kowloon Mosque and Islamic Centre",
+    "zh": "九龍清真寺暨伊斯蘭中心（尖沙咀彌敦道）",
+    "sub": "Tsim Sha Tsui · 105 Nathan Rd",
+    "cat": "Venues & Campuses",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道九龍清真寺"
+  },
+  {
+    "name": "Hong Kong International Airport (Terminal 1 Departures)",
+    "zh": "香港國際機場一號客運大樓（離境大堂）",
+    "sub": "Chek Lap Kok · Airport",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "請喺一號客運大樓離境大堂落客區停車"
+  },
+  {
+    "name": "Hong Kong International Airport (Arrivals / Car Park 1)",
+    "zh": "香港國際機場（接機大堂 / 一號停車場）",
+    "sub": "Chek Lap Kok · Airport",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "唔該去機場一號停車場上落客區"
+  },
+  {
+    "name": "AsiaWorld-Expo",
+    "zh": "亞洲國際博覽館",
+    "sub": "Chek Lap Kok · Lantau",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "唔該去亞洲國際博覽館東面入口"
+  },
+  {
+    "name": "Hong Kong-Zhuhai-Macao Bridge (HK Port)",
+    "zh": "港珠澳大橋香港口岸（旅檢大樓）",
+    "sub": "Chek Lap Kok · Border Port",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "唔該去港珠澳大橋香港口岸離境大堂"
+  },
+  {
+    "name": "West Kowloon High Speed Rail Station",
+    "zh": "香港西九龍高鐵站",
+    "sub": "West Kowloon · High Speed Rail",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去西九龍高鐵站落客區"
+  },
+  {
+    "name": "Hong Kong Macau Ferry Terminal (Shun Tak Centre)",
+    "zh": "港澳碼頭（上環信德中心）",
+    "sub": "Sheung Wan · Macau Ferry",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去上環信德中心港澳碼頭落客區"
+  },
+  {
+    "name": "China Ferry Terminal (China Hong Kong City)",
+    "zh": "中港碼頭（尖沙咀中港城）",
+    "sub": "Tsim Sha Tsui · Ferry",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去廣東道中港城中港碼頭"
+  },
+  {
+    "name": "Star Ferry Pier (Tsim Sha Tsui)",
+    "zh": "尖沙咀天星碼頭",
+    "sub": "Tsim Sha Tsui · Ferry",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀天星碼頭的士站"
+  },
+  {
+    "name": "Star Ferry Pier (Central Pier 7)",
+    "zh": "中環天星碼頭（七號碼頭）",
+    "sub": "Central · Ferry",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去中環七號碼頭天星小輪"
+  },
+  {
+    "name": "Central Ferry Piers (Piers 2-6 Outlying Islands)",
+    "zh": "中環碼頭（離島渡輪碼頭）",
+    "sub": "Central · Ferries",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去中環離島碼頭落客區"
+  },
+  {
+    "name": "Wan Chai Ferry Pier",
+    "zh": "灣仔渡輪碼頭",
+    "sub": "Wan Chai · Ferry",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔海濱渡輪碼頭"
+  },
+  {
+    "name": "Kai Tak Cruise Terminal",
+    "zh": "啟德郵輪碼頭",
+    "sub": "Kai Tak · Cruise",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德郵輪碼頭落客區"
+  },
+  {
+    "name": "Shenzhen Bay Port (Border Crossing)",
+    "zh": "深圳灣口岸",
+    "sub": "Yuen Long · Border Port",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去深圳灣口岸旅檢大樓"
+  },
+  {
+    "name": "Lok Ma Chau Spur Line Control Point (Futian)",
+    "zh": "落馬洲支線管制站（福田口岸）",
+    "sub": "Lok Ma Chau · Border Port",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去落馬洲支線口岸公共運輸交匯處"
+  },
+  {
+    "name": "Heung Yuen Wai Boundary Control Point (Liantang)",
+    "zh": "香園圍邊境管制站（蓮塘口岸）",
+    "sub": "Ta Kwu Ling · Border Port",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去香園圍口岸旅檢大樓"
+  },
+  {
+    "name": "Airport Express Hong Kong Station",
+    "zh": "機場快綫香港站（中環）",
+    "sub": "Central · Airport Express",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去中環機場快綫香港站的士站"
+  },
+  {
+    "name": "Airport Express Kowloon Station",
+    "zh": "機場快綫九龍站",
+    "sub": "West Kowloon · Airport Express",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去機場快綫九龍站落客區"
+  },
+  {
+    "name": "Airport Express Tsing Yi Station",
+    "zh": "機場快綫青衣站",
+    "sub": "Tsing Yi · Airport Express",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去青衣站機場快綫落客區"
+  },
+  {
+    "name": "Central MTR Station",
+    "zh": "中環港鐵站",
+    "sub": "Central · Island / Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去中環港鐵站出口"
+  },
+  {
+    "name": "Admiralty MTR Station",
+    "zh": "金鐘港鐵站",
+    "sub": "Admiralty · Interchange Hub",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘港鐵站海富中心出口"
+  },
+  {
+    "name": "Wan Chai MTR Station",
+    "zh": "灣仔港鐵站",
+    "sub": "Wan Chai · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔港鐵站軒尼詩道出口"
+  },
+  {
+    "name": "Causeway Bay MTR Station",
+    "zh": "銅鑼灣港鐵站",
+    "sub": "Causeway Bay · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣港鐵站出口"
+  },
+  {
+    "name": "Tin Hau MTR Station",
+    "zh": "天后港鐵站",
+    "sub": "Tin Hau · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去天后港鐵站"
+  },
+  {
+    "name": "Fortress Hill MTR Station",
+    "zh": "炮台山港鐵站",
+    "sub": "Fortress Hill · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去炮台山港鐵站"
+  },
+  {
+    "name": "North Point MTR Station",
+    "zh": "北角港鐵站",
+    "sub": "North Point · Island / TKO Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去北角港鐵站"
+  },
+  {
+    "name": "Quarry Bay MTR Station",
+    "zh": "鰂魚涌港鐵站",
+    "sub": "Quarry Bay · Island / TKO Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去鰂魚涌港鐵站"
+  },
+  {
+    "name": "Tai Koo MTR Station",
+    "zh": "太古港鐵站",
+    "sub": "Tai Koo · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去太古港鐵站"
+  },
+  {
+    "name": "Sai Wan Ho MTR Station",
+    "zh": "西灣河港鐵站",
+    "sub": "Sai Wan Ho · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去西灣河港鐵站"
+  },
+  {
+    "name": "Shau Kei Wan MTR Station",
+    "zh": "筲箕灣港鐵站",
+    "sub": "Shau Kei Wan · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去筲箕灣港鐵站"
+  },
+  {
+    "name": "Chai Wan MTR Station",
+    "zh": "柴灣港鐵站",
+    "sub": "Chai Wan · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去柴灣港鐵站"
+  },
+  {
+    "name": "Sheung Wan MTR Station",
+    "zh": "上環港鐵站",
+    "sub": "Sheung Wan · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去上環港鐵站"
+  },
+  {
+    "name": "Sai Ying Pun MTR Station",
+    "zh": "西營盤港鐵站",
+    "sub": "Sai Ying Pun · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去西營盤港鐵站"
+  },
+  {
+    "name": "HKU MTR Station (University of Hong Kong)",
+    "zh": "香港大學港鐵站",
+    "sub": "Pok Fu Lam · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去香港大學港鐵站"
+  },
+  {
+    "name": "Kennedy Town MTR Station",
+    "zh": "堅尼地城港鐵站",
+    "sub": "Kennedy Town · Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去堅尼地城港鐵站"
+  },
+  {
+    "name": "Ocean Park MTR Station",
+    "zh": "海洋公園港鐵站",
+    "sub": "Aberdeen · South Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去海洋公園港鐵站"
+  },
+  {
+    "name": "Wong Chuk Hang MTR Station",
+    "zh": "黃竹坑港鐵站",
+    "sub": "Wong Chuk Hang · South Island Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去黃竹坑港鐵站"
+  },
+  {
+    "name": "Tsim Sha Tsui MTR Station",
+    "zh": "尖沙咀港鐵站",
+    "sub": "Tsim Sha Tsui · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀港鐵站彌敦道出口"
+  },
+  {
+    "name": "East Tsim Sha Tsui MTR Station",
+    "zh": "尖東港鐵站",
+    "sub": "Tsim Sha Tsui East · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去尖東港鐵站"
+  },
+  {
+    "name": "Jordan MTR Station",
+    "zh": "佐敦港鐵站",
+    "sub": "Jordan · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦港鐵站"
+  },
+  {
+    "name": "Yau Ma Tei MTR Station",
+    "zh": "油麻地港鐵站",
+    "sub": "Yau Ma Tei · Tsuen Wan / Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去油麻地港鐵站"
+  },
+  {
+    "name": "Mong Kok MTR Station",
+    "zh": "旺角港鐵站",
+    "sub": "Mong Kok · Tsuen Wan / Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角港鐵站"
+  },
+  {
+    "name": "Mong Kok East MTR Station",
+    "zh": "旺角東港鐵站",
+    "sub": "Mong Kok · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角東港鐵站"
+  },
+  {
+    "name": "Prince Edward MTR Station",
+    "zh": "太子港鐵站",
+    "sub": "Prince Edward · Tsuen Wan / Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去太子港鐵站"
+  },
+  {
+    "name": "Sham Shui Po MTR Station",
+    "zh": "深水埗港鐵站",
+    "sub": "Sham Shui Po · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗港鐵站"
+  },
+  {
+    "name": "Cheung Sha Wan MTR Station",
+    "zh": "長沙灣港鐵站",
+    "sub": "Cheung Sha Wan · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去長沙灣港鐵站"
+  },
+  {
+    "name": "Lai Chi Kok MTR Station",
+    "zh": "荔枝角港鐵站",
+    "sub": "Lai Chi Kok · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去荔枝角港鐵站"
+  },
+  {
+    "name": "Mei Foo MTR Station",
+    "zh": "美孚港鐵站",
+    "sub": "Mei Foo · Tsuen Wan / Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去美孚港鐵站"
+  },
+  {
+    "name": "Kwai Fong MTR Station",
+    "zh": "葵芳港鐵站",
+    "sub": "Kwai Chung · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去葵芳港鐵站"
+  },
+  {
+    "name": "Tsuen Wan MTR Station",
+    "zh": "荃灣港鐵站",
+    "sub": "Tsuen Wan · Tsuen Wan Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去荃灣港鐵站"
+  },
+  {
+    "name": "Tsuen Wan West MTR Station",
+    "zh": "荃灣西港鐵站",
+    "sub": "Tsuen Wan · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去荃灣西港鐵站"
+  },
+  {
+    "name": "Hung Hom MTR Station",
+    "zh": "紅磡港鐵站",
+    "sub": "Hung Hom · East Rail / Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去紅磡港鐵站落客區"
+  },
+  {
+    "name": "Ho Man Tin MTR Station",
+    "zh": "何文田港鐵站",
+    "sub": "Ho Man Tin · Kwun Tong / Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去何文田港鐵站"
+  },
+  {
+    "name": "Whampoa MTR Station",
+    "zh": "黃埔港鐵站",
+    "sub": "Hung Hom · Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去黃埔港鐵站"
+  },
+  {
+    "name": "To Kwa Wan MTR Station",
+    "zh": "土瓜灣港鐵站",
+    "sub": "To Kwa Wan · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去土瓜灣港鐵站"
+  },
+  {
+    "name": "Sung Wong Toi MTR Station",
+    "zh": "宋皇臺港鐵站",
+    "sub": "Kowloon City · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去宋皇臺港鐵站"
+  },
+  {
+    "name": "Kai Tak MTR Station",
+    "zh": "啟德港鐵站",
+    "sub": "Kai Tak · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德港鐵站"
+  },
+  {
+    "name": "Diamond Hill MTR Station",
+    "zh": "鑽石山港鐵站",
+    "sub": "Diamond Hill · Kwun Tong / Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去鑽石山港鐵站"
+  },
+  {
+    "name": "Wong Tai Sin MTR Station",
+    "zh": "黃大仙港鐵站",
+    "sub": "Wong Tai Sin · Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去黃大仙港鐵站"
+  },
+  {
+    "name": "Kowloon Tong MTR Station",
+    "zh": "九龍塘港鐵站",
+    "sub": "Kowloon Tong · East Rail / Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍塘港鐵站"
+  },
+  {
+    "name": "Kowloon Bay MTR Station",
+    "zh": "九龍灣港鐵站",
+    "sub": "Kowloon Bay · Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍灣港鐵站"
+  },
+  {
+    "name": "Kwun Tong MTR Station",
+    "zh": "觀塘港鐵站",
+    "sub": "Kwun Tong · Kwun Tong Line",
+    "cat": "Stations & Transit",
+    "taxi": "Urban Red",
+    "note": "唔該去觀塘港鐵站"
+  },
+  {
+    "name": "Tseung Kwan O MTR Station",
+    "zh": "將軍澳港鐵站",
+    "sub": "Tseung Kwan O · TKO Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去將軍澳港鐵站"
+  },
+  {
+    "name": "Tai Wai MTR Station",
+    "zh": "大圍港鐵站",
+    "sub": "Tai Wai · East Rail / Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去大圍港鐵站"
+  },
+  {
+    "name": "Sha Tin MTR Station",
+    "zh": "沙田港鐵站",
+    "sub": "Sha Tin · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田港鐵站"
+  },
+  {
+    "name": "University MTR Station (CUHK)",
+    "zh": "大學港鐵站（香港中文大學）",
+    "sub": "Ma Liu Shui · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去大學港鐵站"
+  },
+  {
+    "name": "Tai Po Market MTR Station",
+    "zh": "大埔墟港鐵站",
+    "sub": "Tai Po · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去大埔墟港鐵站"
+  },
+  {
+    "name": "Fanling MTR Station",
+    "zh": "粉嶺港鐵站",
+    "sub": "Fanling · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去粉嶺港鐵站"
+  },
+  {
+    "name": "Sheung Shui MTR Station",
+    "zh": "上水港鐵站",
+    "sub": "Sheung Shui · East Rail Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去上水港鐵站"
+  },
+  {
+    "name": "Yuen Long MTR Station",
+    "zh": "元朗港鐵站",
+    "sub": "Yuen Long · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去元朗港鐵站"
+  },
+  {
+    "name": "Tin Shui Wai MTR Station",
+    "zh": "天水圍港鐵站",
+    "sub": "Tin Shui Wai · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去天水圍港鐵站"
+  },
+  {
+    "name": "Tuen Mun MTR Station",
+    "zh": "屯門港鐵站",
+    "sub": "Tuen Mun · Tuen Ma Line",
+    "cat": "Stations & Transit",
+    "taxi": "Red / Green",
+    "note": "唔該去屯門港鐵站"
+  },
+  {
+    "name": "Tung Chung MTR Station",
+    "zh": "東涌港鐵站",
+    "sub": "Tung Chung · Tung Chung Line",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌港鐵站"
+  },
+  {
+    "name": "Sunny Bay MTR Station",
+    "zh": "欣澳港鐵站",
+    "sub": "Lantau · Disneyland Resort Line",
+    "cat": "Stations & Transit",
+    "taxi": "All Taxis",
+    "note": "唔該去欣澳港鐵站"
+  },
+  {
+    "name": "Kowloon Shangri-La",
+    "zh": "九龍香格里拉大酒店",
+    "sub": "Tsim Sha Tsui East · 64 Mody Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道九龍香格里拉酒店正門"
+  },
+  {
+    "name": "Island Shangri-La",
+    "zh": "港島香格里拉大酒店",
+    "sub": "Admiralty · Pacific Place",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘太古廣場港島香格里拉酒店"
+  },
+  {
+    "name": "The Peninsula Hong Kong",
+    "zh": "香港半島酒店",
+    "sub": "Tsim Sha Tsui · Salisbury Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道半島酒店正門"
+  },
+  {
+    "name": "Rosewood Hong Kong",
+    "zh": "香港瑰麗酒店",
+    "sub": "Tsim Sha Tsui · Victoria Dockside",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道香港瑰麗酒店"
+  },
+  {
+    "name": "The Ritz-Carlton Hong Kong",
+    "zh": "香港麗思卡爾頓酒店",
+    "sub": "West Kowloon · ICC",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站環球貿易廣場麗思卡爾頓酒店"
+  },
+  {
+    "name": "W Hong Kong",
+    "zh": "香港W酒店",
+    "sub": "West Kowloon · Elements",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站圓方香港W酒店"
+  },
+  {
+    "name": "Regent Hong Kong",
+    "zh": "香港麗晶酒店",
+    "sub": "Tsim Sha Tsui · 18 Salisbury Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道香港麗晶酒店"
+  },
+  {
+    "name": "InterContinental Grand Stanford Hong Kong",
+    "zh": "海景嘉福洲際酒店",
+    "sub": "Tsim Sha Tsui East · 70 Mody Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道海景嘉福洲際酒店"
+  },
+  {
+    "name": "Four Seasons Hotel Hong Kong",
+    "zh": "香港四季酒店",
+    "sub": "Central · IFC",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環金融街香港四季酒店"
+  },
+  {
+    "name": "Mandarin Oriental Hong Kong",
+    "zh": "香港文華東方酒店",
+    "sub": "Central · 5 Connaught Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環干諾道中香港文華東方酒店"
+  },
+  {
+    "name": "The Landmark Mandarin Oriental",
+    "zh": "置地文華東方酒店",
+    "sub": "Central · 15 Queen's Rd Central",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環皇后大道中置地文華東方酒店"
+  },
+  {
+    "name": "The Upper House",
+    "zh": "奕居",
+    "sub": "Admiralty · Pacific Place",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘太古廣場奕居酒店"
+  },
+  {
+    "name": "JW Marriott Hotel Hong Kong",
+    "zh": "香港JW萬豪酒店",
+    "sub": "Admiralty · Pacific Place",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘太古廣場JW萬豪酒店"
+  },
+  {
+    "name": "Conrad Hong Kong",
+    "zh": "香港港麗酒店",
+    "sub": "Admiralty · Pacific Place",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘太古廣場港麗酒店"
+  },
+  {
+    "name": "The Murray, Hong Kong",
+    "zh": "香港美利酒店",
+    "sub": "Central · 22 Cotton Tree Dr",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環紅棉路香港美利酒店"
+  },
+  {
+    "name": "Grand Hyatt Hong Kong",
+    "zh": "香港君悅酒店",
+    "sub": "Wan Chai · 1 Harbour Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔港灣道香港君悅酒店"
+  },
+  {
+    "name": "Renaissance Hong Kong Harbour View Hotel",
+    "zh": "香港萬麗海景酒店",
+    "sub": "Wan Chai · 1 Harbour Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔港灣道萬麗海景酒店"
+  },
+  {
+    "name": "The St. Regis Hong Kong",
+    "zh": "香港瑞吉酒店",
+    "sub": "Wan Chai · 1 Harbour Dr",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔港灣徑香港瑞吉酒店"
+  },
+  {
+    "name": "The Hari Hong Kong",
+    "zh": "香港夏利酒店",
+    "sub": "Wan Chai · 330 Lockhart Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔駱克道香港夏利酒店"
+  },
+  {
+    "name": "The Fleming Hong Kong",
+    "zh": "芬名酒店",
+    "sub": "Wan Chai · 41 Fleming Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔菲林明道芬名酒店"
+  },
+  {
+    "name": "Dorsett Wanchai Hong Kong",
+    "zh": "香港灣仔帝盛酒店",
+    "sub": "Wan Chai · 387 Queen's Rd East",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔皇后大道東帝盛酒店"
+  },
+  {
+    "name": "Hopewell Hotel",
+    "zh": "合和酒店",
+    "sub": "Wan Chai · 15 Kennedy Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔堅尼地道合和酒店"
+  },
+  {
+    "name": "The Park Lane Hong Kong",
+    "zh": "香港柏寧酒店",
+    "sub": "Causeway Bay · 310 Gloucester Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣告士打道柏寧酒店"
+  },
+  {
+    "name": "Lanson Place Causeway Bay",
+    "zh": "逸蘭銅鑼灣酒店",
+    "sub": "Causeway Bay · 133 Leighton Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣禮頓道逸蘭酒店"
+  },
+  {
+    "name": "Regal Hongkong Hotel",
+    "zh": "富豪香港酒店",
+    "sub": "Causeway Bay · 88 Yee Wo St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣怡和街富豪香港酒店"
+  },
+  {
+    "name": "Crowne Plaza Hong Kong Causeway Bay",
+    "zh": "香港銅鑼灣皇冠假日酒店",
+    "sub": "Causeway Bay · 8 Leighton Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣禮頓道皇冠假日酒店"
+  },
+  {
+    "name": "Harbour Grand Hong Kong",
+    "zh": "港島海逸君綽酒店",
+    "sub": "North Point / Fortress Hill · 23 Oil St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去北角油街港島海逸君綽酒店"
+  },
+  {
+    "name": "Hyatt Centric Victoria Harbour Hong Kong",
+    "zh": "香港維港凱悅尚萃酒店",
+    "sub": "North Point · 1 North Point Estate Ln",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去北角邨里維港凱悅尚萃酒店"
+  },
+  {
+    "name": "EAST Hong Kong",
+    "zh": "香港東隅酒店",
+    "sub": "Tai Koo · 29 Taikoo Shing Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去太古城道香港東隅酒店"
+  },
+  {
+    "name": "The Pottinger Hong Kong",
+    "zh": "中環·石板街酒店",
+    "sub": "Central · 74 Queen's Rd Central",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環士丹利街石板街酒店"
+  },
+  {
+    "name": "Lan Kwai Fong Hotel @ Kau U Fong",
+    "zh": "蘭桂坊酒店＠九如坊",
+    "sub": "Central · 3 Kau U Fong",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環九如坊蘭桂坊酒店"
+  },
+  {
+    "name": "Butterfly on Wellington",
+    "zh": "晉逸精品酒店中環",
+    "sub": "Central · 122 Wellington St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去中環威靈頓街晉逸精品酒店"
+  },
+  {
+    "name": "Sheraton Hong Kong Hotel & Towers",
+    "zh": "香港喜來登酒店",
+    "sub": "Tsim Sha Tsui · 20 Nathan Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道香港喜來登酒店"
+  },
+  {
+    "name": "Hyatt Regency Hong Kong, Tsim Sha Tsui",
+    "zh": "香港尖沙咀凱悅酒店",
+    "sub": "Tsim Sha Tsui · 18 Hanoi Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀河內道凱悅酒店"
+  },
+  {
+    "name": "The Langham Hong Kong",
+    "zh": "香港朗廷酒店",
+    "sub": "Tsim Sha Tsui · 8 Peking Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀北京道香港朗廷酒店"
+  },
+  {
+    "name": "Marco Polo Hongkong Hotel",
+    "zh": "馬哥孛羅香港酒店",
+    "sub": "Tsim Sha Tsui · Harbour City",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道馬哥孛羅香港酒店"
+  },
+  {
+    "name": "Gateway Hotel, Marco Polo",
+    "zh": "港威酒店",
+    "sub": "Tsim Sha Tsui · Harbour City",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道港威酒店"
+  },
+  {
+    "name": "Prince Hotel, Marco Polo",
+    "zh": "太子酒店",
+    "sub": "Tsim Sha Tsui · Harbour City",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道太子酒店"
+  },
+  {
+    "name": "The Mira Hong Kong",
+    "zh": "美麗華酒店",
+    "sub": "Tsim Sha Tsui · 118 Nathan Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道美麗華酒店"
+  },
+  {
+    "name": "Holiday Inn Golden Mile",
+    "zh": "金域假日酒店",
+    "sub": "Tsim Sha Tsui · 50 Nathan Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道金域假日酒店"
+  },
+  {
+    "name": "Hotel ICON",
+    "zh": "唯港薈",
+    "sub": "Tsim Sha Tsui East · 17 Science Museum Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東科學館道唯港薈"
+  },
+  {
+    "name": "New World Millennium Hong Kong Hotel",
+    "zh": "千禧新世界香港酒店",
+    "sub": "Tsim Sha Tsui East · 72 Mody Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道千禧新世界酒店"
+  },
+  {
+    "name": "The Royal Garden",
+    "zh": "帝苑酒店",
+    "sub": "Tsim Sha Tsui East · 69 Mody Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道帝苑酒店"
+  },
+  {
+    "name": "Regal Kowloon Hotel",
+    "zh": "富豪九龍酒店",
+    "sub": "Tsim Sha Tsui East · 71 Mody Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東麼地道富豪九龍酒店"
+  },
+  {
+    "name": "Mondrian Hong Kong",
+    "zh": "香港夢卓恩酒店",
+    "sub": "Tsim Sha Tsui · 8A Hart Ave",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀赫德道夢卓恩酒店"
+  },
+  {
+    "name": "Page148, Page Hotels",
+    "zh": "晉致酒店",
+    "sub": "Tsim Sha Tsui · 148 Austin Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀柯士甸道148號晉致酒店"
+  },
+  {
+    "name": "The Salisbury - YMCA of Hong Kong",
+    "zh": "港青酒店",
+    "sub": "Tsim Sha Tsui · 41 Salisbury Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道港青酒店"
+  },
+  {
+    "name": "Eaton HK",
+    "zh": "香港逸東酒店",
+    "sub": "Jordan · 380 Nathan Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦彌敦道香港逸東酒店"
+  },
+  {
+    "name": "Prudential Hotel",
+    "zh": "恒豐酒店",
+    "sub": "Jordan · 222 Nathan Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦彌敦道恒豐酒店"
+  },
+  {
+    "name": "Hotel Madera Hong Kong",
+    "zh": "木的地酒店",
+    "sub": "Jordan · 1 Cheong Lok St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦長樂街木的地酒店"
+  },
+  {
+    "name": "Cordis, Hong Kong",
+    "zh": "香港康得思酒店",
+    "sub": "Mong Kok · 555 Shanghai St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角上海街香港康得思酒店"
+  },
+  {
+    "name": "Royal Plaza Hotel",
+    "zh": "帝京酒店",
+    "sub": "Mong Kok East · 193 Prince Edward Rd West",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角太子道西帝京酒店"
+  },
+  {
+    "name": "Hilton Garden Inn Hong Kong Mongkok",
+    "zh": "香港旺角希爾頓花園酒店",
+    "sub": "Mong Kok · 2 Soy St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角豉油街希爾頓花園酒店"
+  },
+  {
+    "name": "Dorsett Mongkok, Hong Kong",
+    "zh": "香港旺角帝盛酒店",
+    "sub": "Tai Kok Tsui · 88 Tai Kok Tsui Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去大角咀道旺角帝盛酒店"
+  },
+  {
+    "name": "Kerry Hotel, Hong Kong",
+    "zh": "香港嘉里酒店",
+    "sub": "Hung Hom · 38 Hung Luen Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去紅磡紅鸞道香港嘉里酒店"
+  },
+  {
+    "name": "Harbour Grand Kowloon",
+    "zh": "九龍海逸君綽酒店",
+    "sub": "Whampoa · 20 Tak Fung St",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去黃埔德豐街九龍海逸君綽酒店"
+  },
+  {
+    "name": "Dorsett Kai Tak",
+    "zh": "啟德帝盛酒店",
+    "sub": "Kai Tak · 43 Shing Kai Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德承啟道啟德帝盛酒店"
+  },
+  {
+    "name": "Nina Hotel Tsuen Wan West",
+    "zh": "荃灣西如心酒店",
+    "sub": "Tsuen Wan · 8 Yeung Uk Rd",
+    "cat": "Hotels",
+    "taxi": "Red / Green",
+    "note": "唔該去荃灣楊屋道如心酒店"
+  },
+  {
+    "name": "ALVA HOTEL BY ROYAL",
+    "zh": "帝逸酒店",
+    "sub": "Sha Tin · 1 Yuen Hong St",
+    "cat": "Hotels",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田源康街帝逸酒店"
+  },
+  {
+    "name": "Hyatt Regency Hong Kong, Sha Tin",
+    "zh": "香港沙田凱悅酒店",
+    "sub": "Sha Tin · 18 Chak Cheung St",
+    "cat": "Hotels",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田澤祥街沙田凱悅酒店"
+  },
+  {
+    "name": "Regal Airport Hotel",
+    "zh": "富豪機場酒店",
+    "sub": "Airport · 9 Cheong Tat Rd",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去機場暢達路富豪機場酒店"
+  },
+  {
+    "name": "Hong Kong SkyCity Marriott Hotel",
+    "zh": "香港天際萬豪酒店",
+    "sub": "Airport · 1 Sky City Rd East",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去機場航天城東路天際萬豪酒店"
+  },
+  {
+    "name": "Regala Skycity Hotel",
+    "zh": "麗豪航天城酒店",
+    "sub": "Airport · 8 Airport Expo Blvd",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去機場航展道麗豪航天城酒店"
+  },
+  {
+    "name": "Novotel Citygate Hong Kong",
+    "zh": "諾富特東薈城酒店",
+    "sub": "Tung Chung · 51 Man Tung Rd",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌文東路諾富特東薈城酒店"
+  },
+  {
+    "name": "The Silveri Hong Kong - MGallery",
+    "zh": "香港銀樾美憬閣精選酒店",
+    "sub": "Tung Chung · 16 Tat Tung Rd",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌達東路銀樾美憬閣酒店"
+  },
+  {
+    "name": "Hong Kong Disneyland Hotel",
+    "zh": "香港迪士尼樂園酒店",
+    "sub": "Lantau · Disneyland Resort",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去香港迪士尼樂園酒店"
+  },
+  {
+    "name": "Disney Explorers Lodge",
+    "zh": "迪士尼探索家度假酒店",
+    "sub": "Lantau · Disneyland Resort",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去迪士尼探索家度假酒店"
+  },
+  {
+    "name": "Disney's Hollywood Hotel",
+    "zh": "迪士尼好萊塢酒店",
+    "sub": "Lantau · Disneyland Resort",
+    "cat": "Hotels",
+    "taxi": "All Taxis",
+    "note": "唔該去迪士尼好萊塢酒店"
+  },
+  {
+    "name": "Hong Kong Ocean Park Marriott Hotel",
+    "zh": "香港海洋公園萬豪酒店",
+    "sub": "Wong Chuk Hang · 180 Wong Chuk Hang Rd",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去黃竹坑道海洋公園萬豪酒店"
+  },
+  {
+    "name": "The Fullerton Ocean Park Hotel Hong Kong",
+    "zh": "香港富麗敦海洋公園酒店",
+    "sub": "Aberdeen · 3 Ocean Dr",
+    "cat": "Hotels",
+    "taxi": "Urban Red",
+    "note": "唔該去海洋徑富麗敦海洋公園酒店"
+  },
+  {
+    "name": "Victoria Peak (The Peak Tower / Peak Tram Upper Terminus)",
+    "zh": "山頂凌霄閣（太平山頂）",
+    "sub": "The Peak · Scenic Viewpoint",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去山頂道山頂凌霄閣落客區"
+  },
+  {
+    "name": "Peak Tram Lower Terminus (Garden Road)",
+    "zh": "山頂纜車中環總站（花園道）",
+    "sub": "Central · Peak Tram",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去中環花園道山頂纜車總站"
+  },
+  {
+    "name": "Hong Kong Disneyland",
+    "zh": "香港迪士尼樂園",
+    "sub": "Lantau Island · Theme Park",
+    "cat": "Attractions",
+    "taxi": "All Taxis",
+    "note": "唔該去香港迪士尼樂園的士落客區"
+  },
+  {
+    "name": "Ocean Park Hong Kong (Main Entrance)",
+    "zh": "香港海洋公園（正門）",
+    "sub": "Wong Chuk Hang · Theme Park",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去香港海洋公園正門落客區"
+  },
+  {
+    "name": "Water World Ocean Park",
+    "zh": "海洋公園水上樂園",
+    "sub": "Tai Shue Wan · Water Park",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去大樹灣海洋公園水上樂園"
+  },
+  {
+    "name": "Ngong Ping 360 Cable Car (Tung Chung Terminal)",
+    "zh": "昂坪360纜車站（東涌）",
+    "sub": "Tung Chung · Cable Car",
+    "cat": "Attractions",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌達東路昂坪360纜車站"
+  },
+  {
+    "name": "Tian Tan Buddha (Big Buddha) & Po Lin Monastery",
+    "zh": "天壇大佛 / 寶蓮禪寺（昂坪）",
+    "sub": "Ngong Ping · Lantau Island",
+    "cat": "Attractions",
+    "taxi": "Lantau Blue",
+    "note": "唔該去昂坪天壇大佛寶蓮禪寺"
+  },
+  {
+    "name": "Tai O Fishing Village",
+    "zh": "大澳漁村",
+    "sub": "Lantau Island · Heritage Village",
+    "cat": "Attractions",
+    "taxi": "Lantau Blue",
+    "note": "唔該去大澳巴士總站落客區"
+  },
+  {
+    "name": "Avenue of Stars",
+    "zh": "星光大道",
+    "sub": "Tsim Sha Tsui · Waterfront",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道星光大道"
+  },
+  {
+    "name": "Hong Kong Observation Wheel (Central Waterfront)",
+    "zh": "香港摩天輪（中環海濱）",
+    "sub": "Central · Waterfront",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去中環民光街香港摩天輪"
+  },
+  {
+    "name": "Sky100 Hong Kong Observation Deck",
+    "zh": "天際100香港觀景台（ICC）",
+    "sub": "West Kowloon · ICC",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站環球貿易廣場天際100"
+  },
+  {
+    "name": "M+ Museum (West Kowloon Cultural District)",
+    "zh": "M+博物館（西九文化區）",
+    "sub": "West Kowloon · Museum",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去西九文化區博物館道M+博物館"
+  },
+  {
+    "name": "Hong Kong Palace Museum",
+    "zh": "香港故宮文化博物館",
+    "sub": "West Kowloon · Museum",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去西九文化區香港故宮文化博物館"
+  },
+  {
+    "name": "Xiqu Centre (West Kowloon)",
+    "zh": "戲曲中心（西九文化區）",
+    "sub": "West Kowloon · Theatre",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去柯士甸道西戲曲中心"
+  },
+  {
+    "name": "Hong Kong Museum of Art (HKMoA)",
+    "zh": "香港藝術館",
+    "sub": "Tsim Sha Tsui · 10 Salisbury Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道香港藝術館"
+  },
+  {
+    "name": "Hong Kong Space Museum",
+    "zh": "香港太空館",
+    "sub": "Tsim Sha Tsui · 10 Salisbury Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道香港太空館"
+  },
+  {
+    "name": "Hong Kong Science Museum",
+    "zh": "香港科學館",
+    "sub": "Tsim Sha Tsui East · 2 Science Museum Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀東科學館道香港科學館"
+  },
+  {
+    "name": "Hong Kong Museum of History",
+    "zh": "香港歷史博物館",
+    "sub": "Tsim Sha Tsui East · 100 Chatham Rd South",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀漆咸道南香港歷史博物館"
+  },
+  {
+    "name": "Kowloon Park",
+    "zh": "九龍公園",
+    "sub": "Tsim Sha Tsui · Nathan Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道九龍公園"
+  },
+  {
+    "name": "Hong Kong Park",
+    "zh": "香港公園",
+    "sub": "Admiralty · Cotton Tree Dr",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘紅棉路香港公園"
+  },
+  {
+    "name": "Victoria Park",
+    "zh": "維多利亞公園",
+    "sub": "Causeway Bay · Park",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣告士打道維多利亞公園"
+  },
+  {
+    "name": "Golden Bauhinia Square (HKCEC)",
+    "zh": "金紫荊廣場（香港會議展覽中心）",
+    "sub": "Wan Chai · Waterfront",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔博覽道金紫荊廣場"
+  },
+  {
+    "name": "Wong Tai Sin Temple (Sik Sik Yuen)",
+    "zh": "嗇色園黃大仙祠",
+    "sub": "Wong Tai Sin · Temple",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去黃大仙竹園村黃大仙祠正門"
+  },
+  {
+    "name": "Chi Lin Nunnery & Nan Lian Garden",
+    "zh": "志蓮淨苑 / 南蓮園池",
+    "sub": "Diamond Hill · Temple & Garden",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去鑽石山鳳德道南蓮園池正門"
+  },
+  {
+    "name": "Man Mo Temple (Hollywood Road)",
+    "zh": "文武廟（荷李活道）",
+    "sub": "Sheung Wan · Historic Temple",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去上環荷李活道文武廟"
+  },
+  {
+    "name": "Tai Kwun (Centre for Heritage and Arts)",
+    "zh": "大館（中區警署建築群）",
+    "sub": "Central · 10 Hollywood Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去中環荷李活道大館"
+  },
+  {
+    "name": "PMQ (Police Married Quarters)",
+    "zh": "PMQ元創方",
+    "sub": "Central · 35 Aberdeen St",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去中環鴨巴甸街PMQ元創方"
+  },
+  {
+    "name": "Central Market",
+    "zh": "中環街市",
+    "sub": "Central · 93 Queen's Rd Central",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去中環皇后大道中中環街市"
+  },
+  {
+    "name": "Repulse Bay Beach & The Pulse",
+    "zh": "淺水灣海灘 / The Pulse",
+    "sub": "Repulse Bay · Southside",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去淺水灣海灘道The Pulse"
+  },
+  {
+    "name": "Stanley Plaza & Murray House",
+    "zh": "赤柱廣場 / 美利樓",
+    "sub": "Stanley · Southside",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去赤柱佳美道赤柱廣場"
+  },
+  {
+    "name": "Shek O Beach",
+    "zh": "石澳泳灘",
+    "sub": "Shek O · Southside",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去石澳泳灘停車場"
+  },
+  {
+    "name": "Aberdeen Promenade & Sampan Pier",
+    "zh": "香港仔海濱公園（避風塘）",
+    "sub": "Aberdeen · Southside",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去香港仔海傍道海濱公園"
+  },
+  {
+    "name": "Monster Building (Yick Cheong Building)",
+    "zh": "怪獸大廈（鰂魚涌益昌大廈）",
+    "sub": "Quarry Bay · 1046 King's Rd",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去鰂魚涌英皇道益昌大廈"
+  },
+  {
+    "name": "Hong Kong Coliseum (Hung Hom)",
+    "zh": "香港體育館（紅磡紅館）",
+    "sub": "Hung Hom · Concert Arena",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去紅磡暢運道香港體育館"
+  },
+  {
+    "name": "Kai Tak Sports Park",
+    "zh": "啟德體育園",
+    "sub": "Kai Tak · Stadium",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德體育園主場館落客區"
+  },
+  {
+    "name": "Happy Valley Racecourse",
+    "zh": "跑馬地馬場",
+    "sub": "Happy Valley · Horse Racing",
+    "cat": "Attractions",
+    "taxi": "Urban Red",
+    "note": "唔該去跑馬地黃泥涌道馬場正門"
+  },
+  {
+    "name": "Sha Tin Racecourse",
+    "zh": "沙田馬場",
+    "sub": "Sha Tin · Horse Racing",
+    "cat": "Attractions",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田馬場落客區"
+  },
+  {
+    "name": "Ten Thousand Buddhas Monastery",
+    "zh": "萬佛寺（沙田）",
+    "sub": "Sha Tin · Pai Tau Village",
+    "cat": "Attractions",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田排頭村萬佛寺入口"
+  },
+  {
+    "name": "Hong Kong Wetland Park",
+    "zh": "香港濕地公園",
+    "sub": "Tin Shui Wai · Nature Park",
+    "cat": "Attractions",
+    "taxi": "Red / Green",
+    "note": "唔該去天水圍濕地公園路香港濕地公園"
+  },
+  {
+    "name": "Sai Kung Public Pier & Waterfront",
+    "zh": "西貢公眾碼頭 / 西貢海傍",
+    "sub": "Sai Kung · Waterfront",
+    "cat": "Attractions",
+    "taxi": "Red / Green",
+    "note": "唔該去西貢海傍廣場公眾碼頭"
+  },
+  {
+    "name": "Harbour City",
+    "zh": "海港城",
+    "sub": "Tsim Sha Tsui · Canton Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道海港城落客區"
+  },
+  {
+    "name": "K11 MUSEA",
+    "zh": "K11 MUSEA（維港文化匯）",
+    "sub": "Tsim Sha Tsui · 18 Salisbury Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道K11 MUSEA"
+  },
+  {
+    "name": "K11 Art Mall",
+    "zh": "K11購物藝術館",
+    "sub": "Tsim Sha Tsui · 18 Hanoi Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀河內道K11購物藝術館"
+  },
+  {
+    "name": "The ONE",
+    "zh": "The ONE 商場",
+    "sub": "Tsim Sha Tsui · 100 Nathan Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道The ONE"
+  },
+  {
+    "name": "iSQUARE",
+    "zh": "國際廣場 iSQUARE",
+    "sub": "Tsim Sha Tsui · 63 Nathan Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道國際廣場"
+  },
+  {
+    "name": "Mira Place 1 & 2",
+    "zh": "美麗華廣場",
+    "sub": "Tsim Sha Tsui · 132 Nathan Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道美麗華廣場"
+  },
+  {
+    "name": "1881 Heritage",
+    "zh": "1881 Heritage（前水警總部）",
+    "sub": "Tsim Sha Tsui · 2A Canton Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道1881"
+  },
+  {
+    "name": "Silvercord",
+    "zh": "新港中心",
+    "sub": "Tsim Sha Tsui · 30 Canton Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道新港中心"
+  },
+  {
+    "name": "Elements",
+    "zh": "圓方 ELEMENTS",
+    "sub": "West Kowloon · Kowloon Station",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍站圓方商場落客區"
+  },
+  {
+    "name": "Langham Place",
+    "zh": "朗豪坊",
+    "sub": "Mong Kok · 8 Argyle St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角亞皆老街朗豪坊"
+  },
+  {
+    "name": "MOKO (Grand Century Place)",
+    "zh": "MOKO新世紀廣場",
+    "sub": "Mong Kok East · 193 Prince Edward Rd West",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角太子道西MOKO新世紀廣場"
+  },
+  {
+    "name": "Argyle Centre",
+    "zh": "旺角中心",
+    "sub": "Mong Kok · 688 Nathan Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角彌敦道旺角中心"
+  },
+  {
+    "name": "Sino Centre",
+    "zh": "信和中心",
+    "sub": "Mong Kok · 582 Nathan Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角彌敦道信和中心"
+  },
+  {
+    "name": "Times Square",
+    "zh": "時代廣場",
+    "sub": "Causeway Bay · 1 Matheson St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣勿地臣街時代廣場"
+  },
+  {
+    "name": "Hysan Place",
+    "zh": "希慎廣場",
+    "sub": "Causeway Bay · 500 Hennessy Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣軒尼詩道希慎廣場"
+  },
+  {
+    "name": "SOGO Causeway Bay",
+    "zh": "崇光百貨（銅鑼灣店）",
+    "sub": "Causeway Bay · 555 Hennessy Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣軒尼詩道崇光百貨"
+  },
+  {
+    "name": "Lee Gardens One / Two / Three",
+    "zh": "利園一期 / 二期 / 三期",
+    "sub": "Causeway Bay · 33 Hysan Ave",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣希慎道利園一期"
+  },
+  {
+    "name": "Fashion Walk",
+    "zh": "Fashion Walk 名店坊",
+    "sub": "Causeway Bay · Paterson St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣百德新街Fashion Walk"
+  },
+  {
+    "name": "World Trade Centre (WTC)",
+    "zh": "世貿中心",
+    "sub": "Causeway Bay · 280 Gloucester Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣告士打道世貿中心"
+  },
+  {
+    "name": "Windsor House",
+    "zh": "皇室堡",
+    "sub": "Causeway Bay · 311 Gloucester Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣告士打道皇室堡"
+  },
+  {
+    "name": "ifc mall",
+    "zh": "國際金融中心商場（ifc）",
+    "sub": "Central · 8 Finance St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去中環金融街國際金融中心商場"
+  },
+  {
+    "name": "LANDMARK",
+    "zh": "置地廣場",
+    "sub": "Central · 15 Queen's Rd Central",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去中環皇后大道中置地廣場"
+  },
+  {
+    "name": "Pacific Place",
+    "zh": "太古廣場",
+    "sub": "Admiralty · 88 Queensway",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去金鐘金鐘道太古廣場"
+  },
+  {
+    "name": "Cityplaza",
+    "zh": "太古城中心",
+    "sub": "Tai Koo · 18 Taikoo Shing Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去太古城道太古城中心"
+  },
+  {
+    "name": "Citygate Outlets",
+    "zh": "東薈城名店倉",
+    "sub": "Tung Chung · 20 Tat Tung Rd",
+    "cat": "Malls",
+    "taxi": "All Taxis",
+    "note": "唔該去東涌達東路東薈城名店倉"
+  },
+  {
+    "name": "Festival Walk",
+    "zh": "又一城",
+    "sub": "Kowloon Tong · 80 Tat Chee Ave",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍塘達之路又一城"
+  },
+  {
+    "name": "AIRSIDE",
+    "zh": "AIRSIDE 商場（啟德）",
+    "sub": "Kai Tak · 2 Concorde Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德協調道AIRSIDE商場"
+  },
+  {
+    "name": "MegaBox",
+    "zh": "MegaBox 商場",
+    "sub": "Kowloon Bay · 38 Wang Chiu Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍灣宏照道MegaBox"
+  },
+  {
+    "name": "Telford Plaza",
+    "zh": "德福廣場",
+    "sub": "Kowloon Bay · 33 Wai Yip St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍灣偉業街德福廣場"
+  },
+  {
+    "name": "apm",
+    "zh": "apm 商場（創紀之城五期）",
+    "sub": "Kwun Tong · 418 Kwun Tong Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去觀塘道apm商場"
+  },
+  {
+    "name": "Plaza Hollywood",
+    "zh": "荷里活廣場",
+    "sub": "Diamond Hill · 3 Lung Poon St",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去鑽石山龍蟠街荷里活廣場"
+  },
+  {
+    "name": "Olympian City",
+    "zh": "奧海城",
+    "sub": "Tai Kok Tsui · 18 Hoi Ting Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去大角咀海庭道奧海城"
+  },
+  {
+    "name": "V Walk",
+    "zh": "V Walk 商場（南昌站）",
+    "sub": "Sham Shui Po · 28 Sham Mong Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去深旺道南昌站V Walk"
+  },
+  {
+    "name": "New Town Plaza",
+    "zh": "新城市廣場",
+    "sub": "Sha Tin · 18 Sha Tin Centre St",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去沙田正街新城市廣場"
+  },
+  {
+    "name": "The Wai",
+    "zh": "圍方 The Wai（大圍站）",
+    "sub": "Tai Wai · 18 Che Kung Miu Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去大圍車公廟路圍方商場"
+  },
+  {
+    "name": "Maritime Square",
+    "zh": "青衣城",
+    "sub": "Tsing Yi · 33 Tsing King Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去青衣敬路青衣城"
+  },
+  {
+    "name": "Metroplaza",
+    "zh": "新都會廣場",
+    "sub": "Kwai Fong · 223 Hing Fong Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去葵芳興芳路新都會廣場"
+  },
+  {
+    "name": "OP Mall (Ocean Pride)",
+    "zh": "海之戀商場",
+    "sub": "Tsuen Wan West · 100 Tai Ho Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去荃灣大河道海之戀商場"
+  },
+  {
+    "name": "YOHO MALL",
+    "zh": "形點 YOHO MALL",
+    "sub": "Yuen Long · 9 Long Yat Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去元朗朗日路YOHO MALL"
+  },
+  {
+    "name": "V City",
+    "zh": "V city 商場",
+    "sub": "Tuen Mun · 83 Tuen Mun Heung Sze Wui Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去屯門鄉事會路V city"
+  },
+  {
+    "name": "PopCorn",
+    "zh": "PopCorn 商場",
+    "sub": "Tseung Kwan O · 9 Tong Yin St",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去將軍澳唐賢街PopCorn"
+  },
+  {
+    "name": "Temple Street Night Market",
+    "zh": "廟街夜市（佐敦 / 油麻地）",
+    "sub": "Jordan / Yau Ma Tei · Night Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去佐敦道廟街牌坊入口"
+  },
+  {
+    "name": "Ladies' Market (Tung Choi Street)",
+    "zh": "女人街（旺角通菜街）",
+    "sub": "Mong Kok · Street Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角亞皆老街通菜街女人街"
+  },
+  {
+    "name": "Sneaker Street (Fa Yuen Street)",
+    "zh": "波鞋街（旺角花園街）",
+    "sub": "Mong Kok · Sneakers & Sports",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角花園街波鞋街"
+  },
+  {
+    "name": "Goldfish Market (Tung Choi Street North)",
+    "zh": "金魚街（通菜街北段）",
+    "sub": "Prince Edward / Mong Kok · Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去太子通菜街金魚街"
+  },
+  {
+    "name": "Flower Market (Flower Market Road)",
+    "zh": "旺角花墟（花墟道）",
+    "sub": "Prince Edward · Flower Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去太子花墟道花墟"
+  },
+  {
+    "name": "Yuen Po Street Bird Garden",
+    "zh": "雀仔街（園圃街雀鳥花園）",
+    "sub": "Prince Edward · Bird Garden",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去太子園圃街雀鳥花園"
+  },
+  {
+    "name": "Jade Market (Kansu Street)",
+    "zh": "油麻地玉器市場（甘肅街）",
+    "sub": "Yau Ma Tei · Jade Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去油麻地甘肅街玉器市場"
+  },
+  {
+    "name": "Apliu Street Flea Market (Electronics)",
+    "zh": "鴨寮街跳蚤市場（深水埗）",
+    "sub": "Sham Shui Po · Electronics & Flea Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗鴨寮街"
+  },
+  {
+    "name": "Fuk Wing Street (Toy Street)",
+    "zh": "福榮街玩具街（深水埗）",
+    "sub": "Sham Shui Po · Toys & Wholesale",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗福榮街玩具街"
+  },
+  {
+    "name": "Ki Lung Street & Yu Chau Street (Fabric / Bead Street)",
+    "zh": "基隆街 / 汝州街（深水埗布藝珠仔街）",
+    "sub": "Sham Shui Po · Fabrics & Crafts",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗汝州街"
+  },
+  {
+    "name": "Golden Computer Arcade (Fuk Wa Street)",
+    "zh": "黃金電腦商場（深水埗福華街）",
+    "sub": "Sham Shui Po · Computer Mall",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去深水埗福華街黃金電腦商場"
+  },
+  {
+    "name": "Nathan Road (Tsim Sha Tsui)",
+    "zh": "彌敦道（尖沙咀段）",
+    "sub": "Tsim Sha Tsui · Main Avenue",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道"
+  },
+  {
+    "name": "Canton Road (Tsim Sha Tsui)",
+    "zh": "廣東道（尖沙咀名店街）",
+    "sub": "Tsim Sha Tsui · Luxury Shopping",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀廣東道"
+  },
+  {
+    "name": "Granville Road (Tsim Sha Tsui)",
+    "zh": "加連威老道（尖沙咀）",
+    "sub": "Tsim Sha Tsui · Fashion Street",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀加連威老道"
+  },
+  {
+    "name": "Kimberley Road (Korean Street)",
+    "zh": "金巴利道（尖沙咀韓國街）",
+    "sub": "Tsim Sha Tsui · Dining & Korean Food",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀金巴利道"
+  },
+  {
+    "name": "Knutsford Terrace",
+    "zh": "諾士佛臺（尖沙咀酒吧食街）",
+    "sub": "Tsim Sha Tsui · Dining & Bars",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀天文臺道諾士佛臺入口"
+  },
+  {
+    "name": "Chungking Mansions",
+    "zh": "重慶大廈（尖沙咀彌敦道36-44號）",
+    "sub": "Tsim Sha Tsui · Nathan Rd",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀彌敦道重慶大廈"
+  },
+  {
+    "name": "Lan Kwai Fong (LKF)",
+    "zh": "蘭桂坊（中環）",
+    "sub": "Central · Nightlife & Dining",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環德己立街蘭桂坊入口"
+  },
+  {
+    "name": "SoHo (Staunton Street & Elgin Street)",
+    "zh": "蘇豪區（士丹頓街 / 伊利近街）",
+    "sub": "Central · Dining & Cafes",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環士丹頓街蘇豪區"
+  },
+  {
+    "name": "Hollywood Road",
+    "zh": "荷李活道（中環 / 上環）",
+    "sub": "Central / Sheung Wan · Antiques & Art",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環荷李活道"
+  },
+  {
+    "name": "Cat Street (Upper Lascar Row)",
+    "zh": "摩羅上街古董街（上環）",
+    "sub": "Sheung Wan · Antiques & Curios",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去上環摩羅上街"
+  },
+  {
+    "name": "Pottinger Street (Stone Slabs Street)",
+    "zh": "砵典乍街（中環石板街）",
+    "sub": "Central · Historic Street",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環皇后大道中石板街口"
+  },
+  {
+    "name": "Graham Street Wet Market",
+    "zh": "嘉咸街市集（中環）",
+    "sub": "Central · Open-Air Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環結志街嘉咸街市集"
+  },
+  {
+    "name": "Dried Seafood Street (Des Voeux Road West)",
+    "zh": "海味街（上環德輔道西）",
+    "sub": "Sheung Wan · Dried Seafood",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去上環德輔道西海味街"
+  },
+  {
+    "name": "Ginseng & Bird's Nest Street (Bonham Strand West)",
+    "zh": "參茸燕窩街（文咸西街）",
+    "sub": "Sheung Wan · Herbal Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去上環文咸西街"
+  },
+  {
+    "name": "Queen's Road Central",
+    "zh": "皇后大道中",
+    "sub": "Central · Main Street",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去中環皇后大道中"
+  },
+  {
+    "name": "Lockhart Road (Wan Chai)",
+    "zh": "駱克道（灣仔）",
+    "sub": "Wan Chai · Dining & Bars",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔駱克道"
+  },
+  {
+    "name": "Lee Tung Avenue",
+    "zh": "利東街（灣仔囍帖街）",
+    "sub": "Wan Chai · 200 Queen's Rd East",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去灣仔皇后大道東利東街"
+  },
+  {
+    "name": "Jardine's Crescent Open-Air Market",
+    "zh": "渣甸坊市集（銅鑼灣）",
+    "sub": "Causeway Bay · Street Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣渣甸坊"
+  },
+  {
+    "name": "Chun Yeung Street Wet Market (Tram Market)",
+    "zh": "春秧街街市（北角電車街市）",
+    "sub": "North Point · Street Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去北角春秧街"
+  },
+  {
+    "name": "Stanley Market",
+    "zh": "赤柱市集",
+    "sub": "Stanley · Street Market",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去赤柱村道赤柱市集入口"
+  },
+  {
+    "name": "Sai Yeung Choi Street South",
+    "zh": "西洋菜南街（旺角）",
+    "sub": "Mong Kok · Shopping Street",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角西洋菜南街"
+  },
+  {
+    "name": "Dundas Street (Street Food)",
+    "zh": "登打士街（旺角小食街）",
+    "sub": "Mong Kok · Street Food",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去旺角登打士街"
+  },
+  {
+    "name": "Nga Tsin Wai Road (Kowloon City Food Street)",
+    "zh": "衙前圍道（九龍城食街）",
+    "sub": "Kowloon City · Thai & Local Food",
+    "cat": "Streets & Markets",
+    "taxi": "Urban Red",
+    "note": "唔該去九龍城衙前圍道"
+  },
+  {
+    "name": "Sai Kung Seafood Street (Hoi Pong Square)",
+    "zh": "西貢海鮮街（海傍廣場）",
+    "sub": "Sai Kung · Seafood Restaurants",
+    "cat": "Streets & Markets",
+    "taxi": "Red / Green",
+    "note": "唔該去西貢海傍廣場海鮮街"
+  },
+  {
+    "name": "Lau Fau Shan Seafood Market",
+    "zh": "流浮山海鮮市場",
+    "sub": "Yuen Long · Seafood & Oysters",
+    "cat": "Streets & Markets",
+    "taxi": "Red / Green",
+    "note": "唔該去流浮山正大街海鮮市場"
+  }
+]
