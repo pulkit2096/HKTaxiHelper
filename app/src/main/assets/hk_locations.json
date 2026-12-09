@@ -1,5 +1,872 @@
 [
   {
+    "name": "Lung Fung Mall / Lung Fung Dispensary (龍豐商場 / 龍豐藥房)",
+    "zh": "龍豐商場 / 龍豐集團",
+    "sub": "22 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Malls",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Lung Fung Mall — Central (37 Queen's Road Central)",
+        "zh": "龍豐商場（中環皇后大道中37號余道生行）",
+        "sub": "Central · G/F & M/F, Yu To Sang Bldg, 37 Queen's Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中37號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Admiralty (Queensway Plaza)",
+        "zh": "龍豐商場（金鐘道93號金鐘廊1樓B04號舖）",
+        "sub": "Admiralty · Shop B04, 1/F, Queensway Plaza, 93 Queensway",
+        "taxi": "Urban Red",
+        "note": "唔該去金鐘道金鐘廊龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Causeway Bay (LAFORET)",
+        "zh": "龍豐商場（銅鑼灣東角道24-26號置安大廈LAFORET地下）",
+        "sub": "Causeway Bay · Shop G01, G/F, LAFORET, East Point Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣東角道LAFORET龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — North Point (135 King's Road)",
+        "zh": "龍豐商場（北角英皇道135-145號民眾大廈地下）",
+        "sub": "North Point · Shop 1-3, G/F, United Bldg, 135-145 King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去北角英皇道135號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Quarry Bay / Tai Koo (Kornhill Plaza)",
+        "zh": "龍豐商場（鰂魚涌康山道1號康怡廣場北座M層）",
+        "sub": "Quarry Bay · Mezzanine A, North Tower, Kornhill Plaza",
+        "taxi": "Urban Red",
+        "note": "唔該去鰂魚涌康山道康怡廣場"
+      },
+      {
+        "name": "Lung Fung Mall — Tsim Sha Tsui (Carnarvon Plaza)",
+        "zh": "龍豐商場（尖沙咀加拿分道20號加拿芬廣場地下）",
+        "sub": "Tsim Sha Tsui · G/F, Carnarvon Plaza, 20 Carnarvon Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加拿分道20號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Tsim Sha Tsui (Canton Road Manley House)",
+        "zh": "龍豐商場（尖沙咀廣東道86-98號文利大廈地下）",
+        "sub": "Tsim Sha Tsui · Stores 1-3, G/F, Manley House, 86-98 Canton Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道86號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Tsim Sha Tsui (Star House / Star Ferry)",
+        "zh": "龍豐商場（尖沙咀梳士巴利道3號星光行地下及1樓）",
+        "sub": "Tsim Sha Tsui · G/F & 1/F, Star House, 3 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭星光行龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Tsim Sha Tsui (73 Peking Road)",
+        "zh": "龍豐（尖沙咀北京道71-77號誠信大廈地下）",
+        "sub": "Tsim Sha Tsui · G/F, Mary Building, 73 Peking Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀北京道73號龍豐"
+      },
+      {
+        "name": "Lung Fung Mall — Tsim Sha Tsui (Silvercord, Canton Road)",
+        "zh": "龍豐（尖沙咀廣東道30號新港中心地下G07號舖）",
+        "sub": "Tsim Sha Tsui · Shop G07, G/F, Silvercord, 30 Canton Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道新港中心"
+      },
+      {
+        "name": "Lung Fung Mall — Jordan (19-21 Jordan Road)",
+        "zh": "龍豐商場（佐敦道19-21號福樂大廈地下）",
+        "sub": "Jordan · G/F, Foremost Building, 19-21 Jordan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦道19號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Mong Kok (Nelson St / Tung Choi St)",
+        "zh": "龍豐商場（旺角奶路臣街6F-6G號及通菜街40-50號）",
+        "sub": "Mong Kok · G/F, 6F-6G Nelson St & 40-50 Tung Choi St",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角奶路臣街通菜街龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Mong Kok (614 Nathan Rd / Sai Yeung Choi St)",
+        "zh": "龍豐商場（旺角彌敦道614號好望角大廈及西洋菜南街13-15號）",
+        "sub": "Mong Kok · G/F, 614 Nathan Rd & 13-15 Sai Yeung Choi St South",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角彌敦道614號龍豐商場"
+      },
+      {
+        "name": "Lung Fung — Mong Kok (Gala Place, 56 Dundas Street)",
+        "zh": "龍豐（旺角登打士街56號家樂坊地下A舖）",
+        "sub": "Mong Kok · Shop A, G/F, Gala Place, 56 Dundas St",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角登打士街家樂坊"
+      },
+      {
+        "name": "Lung Fung Mall — Kai Tak (Kai Tak Mall 2, Kai Tak Sports Park)",
+        "zh": "龍豐商場（啟德體育園啟德零售館2 2樓M2-206號舖）",
+        "sub": "Kai Tak · Shop M2-206, Level 2, Kai Tak Mall 2",
+        "taxi": "Urban Red",
+        "note": "唔該去啟德體育園啟德零售館2"
+      },
+      {
+        "name": "Lung Fung Mall — Hung Hom (Whampoa Garden Site 1)",
+        "zh": "龍豐商場（紅磡黃埔花園第一期地下6A號舖）",
+        "sub": "Whampoa · Shop 6A, G/F, Site 1, Whampoa Garden",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡黃埔花園第一期"
+      },
+      {
+        "name": "Lung Fung Mall — Sheung Shui Flagship (67 San Hong Street)",
+        "zh": "龍豐商場（上水新康街67號地下及1樓旗艦店）",
+        "sub": "Sheung Shui · G/F & 1/F, 67 San Hong Street, Shek Wu Hui",
+        "taxi": "Red / Green",
+        "note": "唔該去上水新康街67號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Sheung Shui (107-109 San Fung Avenue)",
+        "zh": "龍豐商場（上水新豐路107-109號地下）",
+        "sub": "Sheung Shui · G/F, 107-109 San Fung Avenue",
+        "taxi": "Red / Green",
+        "note": "唔該去上水新豐路107號龍豐商場"
+      },
+      {
+        "name": "Lung Fung — Sheung Shui (Lung Fung Garden, 33 Lung Sum Ave)",
+        "zh": "龍豐藥房（上水龍琛路33號龍豐花園1樓3號舖）",
+        "sub": "Sheung Shui · Shop 3, Level 1, Lung Fung Garden, 33 Lung Sum Ave",
+        "taxi": "Red / Green",
+        "note": "唔該去上水龍琛路龍豐花園"
+      },
+      {
+        "name": "Lung Fung — Fanling (Fanling Town Center)",
+        "zh": "龍豐（粉嶺車站路18號粉嶺名都商場2樓）",
+        "sub": "Fanling · Level 2, Fanling Town Center, 18 Fanling Station Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去粉嶺車站路粉嶺名都"
+      },
+      {
+        "name": "Lung Fung Mall — Yuen Long (8 Yu King Square)",
+        "zh": "龍豐商場（元朗裕景坊8號同益大廈地下）",
+        "sub": "Yuen Long · G/F, Tung Yik Bldg, 8 Yu King Square",
+        "taxi": "Red / Green",
+        "note": "唔該去元朗裕景坊8號龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Tuen Mun (Trend Plaza South Wing)",
+        "zh": "龍豐商場（屯門時代廣場南翼3樓）",
+        "sub": "Tuen Mun · Level 3, South Wing, Trend Plaza",
+        "taxi": "Red / Green",
+        "note": "唔該去屯門時代廣場龍豐商場"
+      },
+      {
+        "name": "Lung Fung Mall — Tseung Kwan O (MCP Central / Metro City II)",
+        "zh": "龍豐商場（將軍澳欣景路新都城中心二期UG020號舖）",
+        "sub": "Tseung Kwan O · Shops UG020-21, Metro City Phase II",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳欣景路新都城中心二期"
+      }
+    ]
+  },
+  {
+    "name": "Five Guys (Burgers & Fries)",
+    "zh": "Five Guys 漢堡店",
+    "sub": "6 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Five Guys — Central (Manning House, 48 Queen's Rd Central)",
+        "zh": "Five Guys（中環皇后大道中48號萬年大廈）",
+        "sub": "Central · Manning House, 48 Queen's Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中48號萬年大廈Five Guys"
+      },
+      {
+        "name": "Five Guys — Wan Chai (60 Johnston Road)",
+        "zh": "Five Guys（灣仔莊士敦道60號）",
+        "sub": "Wan Chai · G/F, 60 Johnston Road",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔莊士敦道60號Five Guys"
+      },
+      {
+        "name": "Five Guys — Tsim Sha Tsui (K11 MUSEA)",
+        "zh": "Five Guys（尖沙咀梳士巴利道18號K11 MUSEA）",
+        "sub": "Tsim Sha Tsui · K11 MUSEA, 18 Salisbury Road",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀梳士巴利道K11 MUSEA"
+      },
+      {
+        "name": "Five Guys — Tai Kok Tsui (Olympian City 2)",
+        "zh": "Five Guys（大角咀海庭道18號奧海城二期UG03號舖）",
+        "sub": "Tai Kok Tsui · Shop UG03, Olympian City 2, 18 Hoi Ting Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去大角咀海庭道奧海城二期"
+      },
+      {
+        "name": "Five Guys — Kowloon Tong (Festival Walk)",
+        "zh": "Five Guys（九龍塘達之路80號又一城L2-43號舖）",
+        "sub": "Kowloon Tong · Shop L2-43, Festival Walk, 80 Tat Chee Ave",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍塘達之路又一城"
+      },
+      {
+        "name": "Five Guys — Kwun Tong (apm, Millennium City 5)",
+        "zh": "Five Guys（觀塘道418號創紀之城五期apm）",
+        "sub": "Kwun Tong · apm, 418 Kwun Tong Road",
+        "taxi": "Urban Red",
+        "note": "唔該去觀塘道apm商場"
+      }
+    ]
+  },
+  {
+    "name": "Shake Shack (Burgers & Shakes)",
+    "zh": "Shake Shack 漢堡店",
+    "sub": "10 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Shake Shack — Central (ifc mall Rooftop Terrace)",
+        "zh": "Shake Shack（中環國際金融中心商場4樓4018號舖）",
+        "sub": "Central · Shop 4018, Podium Level 4, ifc mall, 8 Finance St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環金融街國際金融中心商場"
+      },
+      {
+        "name": "Shake Shack — Admiralty (Pacific Place)",
+        "zh": "Shake Shack（金鐘道88號太古廣場1樓105A號舖）",
+        "sub": "Admiralty · Shop 105A, Level 1, Pacific Place, 88 Queensway",
+        "taxi": "Urban Red",
+        "note": "唔該去金鐘金鐘道太古廣場"
+      },
+      {
+        "name": "Shake Shack — Causeway Bay (Times Square)",
+        "zh": "Shake Shack（銅鑼灣勿地臣街1號時代廣場B2層）",
+        "sub": "Causeway Bay · Shop B217-B219, B2/F, Times Square",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣勿地臣街時代廣場"
+      },
+      {
+        "name": "Shake Shack — The Peak (The Peak Tower)",
+        "zh": "Shake Shack（山頂道128號山頂凌霄閣地下G15號舖）",
+        "sub": "The Peak · Shop G15-G16, G/F, The Peak Tower, 128 Peak Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂凌霄閣"
+      },
+      {
+        "name": "Shake Shack — Tsim Sha Tsui (Harbour City Ocean Terminal)",
+        "zh": "Shake Shack（尖沙咀廣東道3號海港城海運大廈地下OT G53）",
+        "sub": "Tsim Sha Tsui · Shop OT G53, G/F, Ocean Terminal, Harbour City",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道海港城"
+      },
+      {
+        "name": "Shake Shack — Tsim Sha Tsui (Avenue of Stars Waterfront)",
+        "zh": "Shake Shack（尖沙咀星光大道海濱長廊地下）",
+        "sub": "Tsim Sha Tsui · G/F, Tsim Sha Tsui Promenade (Avenue of Stars)",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀梳士巴利道星光大道"
+      },
+      {
+        "name": "Shake Shack — West Kowloon (ELEMENTS)",
+        "zh": "Shake Shack（九龍站柯士甸道西1號圓方2樓2001B號舖）",
+        "sub": "West Kowloon · Shop 2001B, 2/F, ELEMENTS, 1 Austin Rd West",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍站圓方商場"
+      },
+      {
+        "name": "Shake Shack — Mong Kok (Langham Place)",
+        "zh": "Shake Shack（旺角亞皆老街8號朗豪坊3樓35A號舖）",
+        "sub": "Mong Kok · Shop 35A, L3, Langham Place, 8 Argyle St",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角亞皆老街朗豪坊"
+      },
+      {
+        "name": "Shake Shack — Sha Tin (New Town Plaza Phase 1)",
+        "zh": "Shake Shack（沙田正街18號新城市廣場一期1樓153號舖）",
+        "sub": "Sha Tin · Shop 153-154, L1, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      },
+      {
+        "name": "Shake Shack — Tung Chung (Citygate Outlets)",
+        "zh": "Shake Shack（東涌達東路20號東薈城名店倉地下G20號舖）",
+        "sub": "Tung Chung · Unit G20, Citygate Outlets, 20 Tat Tung Rd",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      }
+    ]
+  },
+  {
+    "name": "McDonald's Hong Kong (麥當勞 — Major & 24hr Branches)",
+    "zh": "麥當勞",
+    "sub": "18 Key Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "McDonald's — Hong Kong International Airport (Terminal 1 Departures)",
+        "zh": "麥當勞（香港國際機場一號客運大樓離境大堂7樓）",
+        "sub": "Chek Lap Kok · Level 7, Departures Hall, Terminal 1",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓離境大堂"
+      },
+      {
+        "name": "McDonald's — Admiralty (Admiralty Centre — Flagship)",
+        "zh": "麥當勞（金鐘夏慤道18號海富中心地下旗艦店）",
+        "sub": "Admiralty · G/F, Admiralty Centre, 18 Harcourt Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去金鐘夏慤道海富中心"
+      },
+      {
+        "name": "McDonald's — Central (48-52 Des Voeux Road Central)",
+        "zh": "麥當勞（中環德輔道中48-52號裕昌大廈）",
+        "sub": "Central · 48-52 Des Voeux Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環德輔道中48號麥當勞"
+      },
+      {
+        "name": "McDonald's — Central (Lan Kwai Fong / D'Aguilar St)",
+        "zh": "麥當勞（中環德己立街1-13號世紀廣場地庫）",
+        "sub": "Central · Basement, Century Square, 1-13 D'Aguilar St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環德己立街蘭桂坊"
+      },
+      {
+        "name": "McDonald's — Sheung Wan (Shun Tak Centre / Macau Ferry)",
+        "zh": "麥當勞（上環干諾道中200號信德中心2樓）",
+        "sub": "Sheung Wan · 2/F, Shun Tak Centre, 200 Connaught Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去上環信德中心港澳碼頭"
+      },
+      {
+        "name": "McDonald's — Wan Chai (142-146 Johnston Road)",
+        "zh": "麥當勞（灣仔莊士敦道142-146號）",
+        "sub": "Wan Chai · 142-146 Johnston Road",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔莊士敦道142號麥當勞"
+      },
+      {
+        "name": "McDonald's — Causeway Bay (463-483 Lockhart Road / Plaza 2)",
+        "zh": "麥當勞（銅鑼灣駱克道463-483號銅鑼灣廣場二期）",
+        "sub": "Causeway Bay · Causeway Bay Plaza 2, 463 Lockhart Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣駱克道銅鑼灣廣場二期"
+      },
+      {
+        "name": "McDonald's — Causeway Bay (38 Yee Wo Street)",
+        "zh": "麥當勞（銅鑼灣怡和街38號）",
+        "sub": "Causeway Bay · 38 Yee Wo Street (Opposite SOGO)",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣怡和街38號麥當勞"
+      },
+      {
+        "name": "McDonald's — The Peak (The Peak Galleria)",
+        "zh": "麥當勞（山頂道118號山頂廣場地庫）",
+        "sub": "The Peak · Basement, The Peak Galleria, 118 Peak Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂廣場"
+      },
+      {
+        "name": "McDonald's — Tsim Sha Tsui (Star House / Star Ferry)",
+        "zh": "麥當勞（尖沙咀梳士巴利道3號星光行地庫）",
+        "sub": "Tsim Sha Tsui · Basement, Star House, 3 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭星光行"
+      },
+      {
+        "name": "McDonald's — Tsim Sha Tsui (49 Carnarvon Road)",
+        "zh": "麥當勞（尖沙咀加拿分道49號夏蕙樓）",
+        "sub": "Tsim Sha Tsui · 49 Carnarvon Road",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加拿分道49號麥當勞"
+      },
+      {
+        "name": "McDonald's — Tsim Sha Tsui East (South Seas Centre, Mody Rd)",
+        "zh": "麥當勞（尖沙咀東麼地道75號南洋中心地庫）",
+        "sub": "Tsim Sha Tsui East · Basement, South Seas Centre, 75 Mody Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀東麼地道南洋中心"
+      },
+      {
+        "name": "McDonald's — Jordan (222 Nathan Road / Prudential Centre)",
+        "zh": "麥當勞（佐敦彌敦道222號恒豐中心地庫）",
+        "sub": "Jordan · Basement, Prudential Centre, 222 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦彌敦道恒豐中心"
+      },
+      {
+        "name": "McDonald's — Mong Kok (582-592 Nathan Road / Sino Centre)",
+        "zh": "麥當勞（旺角彌敦道582-592號信和中心地庫）",
+        "sub": "Mong Kok · Basement, Sino Centre, 582 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角彌敦道信和中心"
+      },
+      {
+        "name": "McDonald's — West Kowloon High Speed Rail Station",
+        "zh": "麥當勞（香港西九龍高鐵站B2層）",
+        "sub": "West Kowloon · Level B2, West Kowloon Station",
+        "taxi": "Urban Red",
+        "note": "唔該去西九龍高鐵站落客區"
+      },
+      {
+        "name": "McDonald's — Tung Chung (Citygate Outlets)",
+        "zh": "麥當勞（東涌達東路20號東薈城名店倉地下）",
+        "sub": "Tung Chung · G/F, Citygate Outlets, 20 Tat Tung Rd",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      },
+      {
+        "name": "McDonald's — Ngong Ping Village (Lantau Big Buddha)",
+        "zh": "麥當勞（大嶼山昂坪市集13號舖）",
+        "sub": "Ngong Ping · Shop 13, Ngong Ping Village, Lantau",
+        "taxi": "Lantau Blue",
+        "note": "唔該去昂坪天壇大佛寶蓮禪寺"
+      },
+      {
+        "name": "McDonald's — Sha Tin (New Town Plaza Phase 1)",
+        "zh": "麥當勞（沙田新城市廣場一期2樓）",
+        "sub": "Sha Tin · Level 2, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      }
+    ]
+  },
+  {
+    "name": "Jollibee Hong Kong (快樂蜂)",
+    "zh": "Jollibee 快樂蜂",
+    "sub": "14 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Jollibee — Hong Kong International Airport (Terminal 2)",
+        "zh": "Jollibee 快樂蜂（香港國際機場二號客運大樓7樓離境層）",
+        "sub": "Chek Lap Kok · Level 7, Departures, Terminal 2",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場二號客運大樓"
+      },
+      {
+        "name": "Jollibee — Central (Euro Trade Centre, Connaught Rd)",
+        "zh": "Jollibee 快樂蜂（中環干諾道中13-14號歐陸貿易中心地庫）",
+        "sub": "Central · Basement, Euro Trade Centre, 13-14 Connaught Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環干諾道中13號歐陸貿易中心"
+      },
+      {
+        "name": "Jollibee — Causeway Bay (56-58 Yee Wo Street)",
+        "zh": "Jollibee 快樂蜂（銅鑼灣怡和街56-58號新基商業中心地下）",
+        "sub": "Causeway Bay · G/F, San Kei Tower, 56-58 Yee Wo St",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣怡和街56號Jollibee"
+      },
+      {
+        "name": "Jollibee — Wan Chai (138 Wan Chai Road)",
+        "zh": "Jollibee 快樂蜂（灣仔道138號明豐大廈地下）",
+        "sub": "Wan Chai · G/F, Ming Fung Bldg, 138 Wan Chai Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔道138號Jollibee"
+      },
+      {
+        "name": "Jollibee — North Point (370-374 King's Road)",
+        "zh": "Jollibee 快樂蜂（北角英皇道370-374號振華大廈地下）",
+        "sub": "North Point · G/F, China Harbour Bldg, 370 King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去北角英皇道370號Jollibee"
+      },
+      {
+        "name": "Jollibee — Kennedy Town (51 Smithfield)",
+        "zh": "Jollibee 快樂蜂（堅尼地城士美菲路51號聯安新樓地下）",
+        "sub": "Kennedy Town · G/F, 51 Smithfield, Kennedy Town",
+        "taxi": "Urban Red",
+        "note": "唔該去堅尼地城士美菲路51號"
+      },
+      {
+        "name": "Jollibee — Tsim Sha Tsui (53-63 Peking Road)",
+        "zh": "Jollibee 快樂蜂（尖沙咀北京道53-63號國都大廈地庫）",
+        "sub": "Tsim Sha Tsui · Basement, Metropole Bldg, 53-63 Peking Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀北京道53號Jollibee"
+      },
+      {
+        "name": "Jollibee — Tsim Sha Tsui (49 Carnarvon Road)",
+        "zh": "Jollibee 快樂蜂（尖沙咀加拿分道49號夏蕙樓地下）",
+        "sub": "Tsim Sha Tsui · G/F, Savoy Mansion, 49 Carnarvon Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加拿分道49號Jollibee"
+      },
+      {
+        "name": "Jollibee — Jordan (204-206 Nathan Road — 24 Hours)",
+        "zh": "Jollibee 快樂蜂（佐敦彌敦道204-206號遠東發展大廈地下）",
+        "sub": "Jordan · G/F, 204-206 Nathan Rd (24 Hours)",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦彌敦道204號Jollibee"
+      },
+      {
+        "name": "Jollibee — Yau Ma Tei (534-538 Nathan Road)",
+        "zh": "Jollibee 快樂蜂（油麻地彌敦道534-538號嘉榮大廈地下）",
+        "sub": "Yau Ma Tei · G/F, Ka Wing Bldg, 534 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去油麻地彌敦道534號Jollibee"
+      },
+      {
+        "name": "Jollibee — Mong Kok (16 Argyle Street)",
+        "zh": "Jollibee 快樂蜂（旺角亞皆老街16號旺角商業大廈1樓）",
+        "sub": "Mong Kok · 1/F, Mongkok Commercial Centre, 16 Argyle St",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角亞皆老街16號Jollibee"
+      },
+      {
+        "name": "Jollibee — Sham Shui Po (Dragon Centre)",
+        "zh": "Jollibee 快樂蜂（深水埗欽州街37K號西九龍中心2樓）",
+        "sub": "Sham Shui Po · Unit 208-209, 2/F, Dragon Centre, 37K Yen Chow St",
+        "taxi": "Urban Red",
+        "note": "唔該去深水埗欽州街西九龍中心"
+      },
+      {
+        "name": "Jollibee — Hung Hom (Whampoa Garden Site 3)",
+        "zh": "Jollibee 快樂蜂（紅磡黃埔花園第三期必嘉街120號地下）",
+        "sub": "Hung Hom · Shop 1B, G/F, Site 3, Whampoa Garden, 120 Baker St",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡黃埔花園第三期"
+      },
+      {
+        "name": "Jollibee — Tsuen Wan (Plaza 88, 88 Yeung Uk Road)",
+        "zh": "Jollibee 快樂蜂（荃灣楊屋道88號Plaza 88 1樓）",
+        "sub": "Tsuen Wan · Shop 17A, 1/F, Plaza 88, 88 Yeung Uk Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣楊屋道Plaza 88"
+      }
+    ]
+  },
+  {
+    "name": "KFC Hong Kong (肯德基 — Major Outlets)",
+    "zh": "KFC 肯德基",
+    "sub": "10 Key Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "KFC — Central (38-44 D'Aguilar Street / Lan Kwai Fong)",
+        "zh": "KFC 肯德基（中環德己立街38-44號好利商業大廈地下）",
+        "sub": "Central · G/F, Ho Lee Commercial Bldg, 38 D'Aguilar St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環德己立街38號KFC"
+      },
+      {
+        "name": "KFC — Causeway Bay (282 Gloucester Road / Excelsior Plaza)",
+        "zh": "KFC 肯德基（銅鑼灣告士打道282號）",
+        "sub": "Causeway Bay · 282 Gloucester Road",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣告士打道282號KFC"
+      },
+      {
+        "name": "KFC — Wan Chai (256-266 Hennessy Road)",
+        "zh": "KFC 肯德基（灣仔軒尼詩道256-266號）",
+        "sub": "Wan Chai · 256-266 Hennessy Road",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔軒尼詩道256號KFC"
+      },
+      {
+        "name": "KFC — Tsim Sha Tsui (Star House / Star Ferry)",
+        "zh": "KFC 肯德基（尖沙咀梳士巴利道3號星光行地下）",
+        "sub": "Tsim Sha Tsui · G/F, Star House, 3 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭星光行"
+      },
+      {
+        "name": "KFC — Tsim Sha Tsui (33-35 Chatham Road South)",
+        "zh": "KFC 肯德基（尖沙咀漆咸道南33-35號友聯大廈地下）",
+        "sub": "Tsim Sha Tsui · G/F, 33-35 Chatham Road South",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀漆咸道南33號KFC"
+      },
+      {
+        "name": "KFC — Jordan (219-227 Nathan Road)",
+        "zh": "KFC 肯德基（佐敦彌敦道219-227號莊士倫敦廣場）",
+        "sub": "Jordan · Chuang's London Plaza, 219 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦彌敦道莊士倫敦廣場"
+      },
+      {
+        "name": "KFC — Mong Kok (688 Nathan Road / Argyle Centre)",
+        "zh": "KFC 肯德基（旺角彌敦道688號旺角中心一期地庫）",
+        "sub": "Mong Kok · Basement, Argyle Centre Phase 1, 688 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角彌敦道旺角中心"
+      },
+      {
+        "name": "KFC — Tung Chung (Citygate Outlets)",
+        "zh": "KFC 肯德基（東涌達東路20號東薈城名店倉）",
+        "sub": "Tung Chung · Citygate Outlets, 20 Tat Tung Rd",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      },
+      {
+        "name": "KFC — Sha Tin (New Town Plaza Phase 1)",
+        "zh": "KFC 肯德基（沙田新城市廣場一期1樓）",
+        "sub": "Sha Tin · Level 1, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      },
+      {
+        "name": "KFC — Hong Kong International Airport (Terminal 1)",
+        "zh": "KFC 肯德基（香港國際機場一號客運大樓離境大堂）",
+        "sub": "Chek Lap Kok · Terminal 1 Departures",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓離境大堂"
+      }
+    ]
+  },
+  {
+    "name": "Sushiro Hong Kong (壽司郎 — Conveyor Belt Sushi)",
+    "zh": "壽司郎 Sushiro",
+    "sub": "14 Key Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Sushiro — Sheung Wan (Infinitus Plaza, 199 Des Voeux Rd Central)",
+        "zh": "壽司郎（上環德輔道中199號無限極廣場2樓201號舖）",
+        "sub": "Sheung Wan · Shop 201, 2/F, Infinitus Plaza, 199 Des Voeux Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去上環德輔道中無限極廣場"
+      },
+      {
+        "name": "Sushiro — Causeway Bay (Causeway Bay Plaza 2)",
+        "zh": "壽司郎（銅鑼灣駱克道463-483號銅鑼灣廣場二期3樓3A號舖）",
+        "sub": "Causeway Bay · Shop 3A, 3/F, Causeway Bay Plaza 2",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣駱克道銅鑼灣廣場二期"
+      },
+      {
+        "name": "Sushiro — Quarry Bay (1060 King's Road)",
+        "zh": "壽司郎（鰂魚涌英皇道1060號栢蕙苑UG樓B號舖）",
+        "sub": "Quarry Bay · Shop B, UG/F, Park Vale, 1060 King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去鰂魚涌英皇道1060號栢蕙苑"
+      },
+      {
+        "name": "Sushiro — Tsim Sha Tsui (Albion Plaza, 2-6 Granville Rd)",
+        "zh": "壽司郎（尖沙咀加連威老道2-6號愛賓商業大廈地下及1樓）",
+        "sub": "Tsim Sha Tsui · G/F & 1/F, Albion Plaza, 2-6 Granville Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加連威老道2號愛賓大廈"
+      },
+      {
+        "name": "Sushiro — Jordan (JD Mall, 233 Nathan Road)",
+        "zh": "壽司郎（佐敦彌敦道233-239號佐敦薈1樓）",
+        "sub": "Jordan · 1/F, JD Mall, 233-239 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦彌敦道233號佐敦薈"
+      },
+      {
+        "name": "Sushiro — Mong Kok (King Wah Centre, 628 Nathan Rd)",
+        "zh": "壽司郎（旺角彌敦道628號瓊華中心地庫）",
+        "sub": "Mong Kok · B/F, King Wah Centre, 628 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角彌敦道瓊華中心"
+      },
+      {
+        "name": "Sushiro — Mong Kok East (MOKO)",
+        "zh": "壽司郎（旺角太子道西193號MOKO新世紀廣場3樓350號舖）",
+        "sub": "Mong Kok East · Shop 350-351, Level 3, MOKO",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角太子道西MOKO新世紀廣場"
+      },
+      {
+        "name": "Sushiro — Sham Shui Po (V Walk, Nam Cheong Station)",
+        "zh": "壽司郎（深水埗深旺道28號V Walk 2樓L2-138號舖）",
+        "sub": "Sham Shui Po · Shop L2-138, Level 2, V Walk",
+        "taxi": "Urban Red",
+        "note": "唔該去深旺道南昌站V Walk"
+      },
+      {
+        "name": "Sushiro — Hung Hom (Whampoa Garden Site 4)",
+        "zh": "壽司郎（紅磡黃埔花園第四期地下G10號舖）",
+        "sub": "Hung Hom · Shop G10, G/F, Site 4, Whampoa Garden",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡黃埔花園第四期"
+      },
+      {
+        "name": "Sushiro — San Po Kong (Mikiki)",
+        "zh": "壽司郎（新蒲崗太子道東638號Mikiki 1樓110號舖）",
+        "sub": "San Po Kong · Shop 110, 1/F, Mikiki, 638 Prince Edward Rd East",
+        "taxi": "Urban Red",
+        "note": "唔該去新蒲崗太子道東Mikiki商場"
+      },
+      {
+        "name": "Sushiro — Kwai Fong (Metroplaza)",
+        "zh": "壽司郎（葵芳興芳路223號新都會廣場1樓176號舖）",
+        "sub": "Kwai Fong · Shop 176-177, 1/F, Metroplaza",
+        "taxi": "Urban Red",
+        "note": "唔該去葵芳興芳路新都會廣場"
+      },
+      {
+        "name": "Sushiro — Tsuen Wan (Tsuen Wan Plaza)",
+        "zh": "壽司郎（荃灣大壩街4-30號荃灣廣場3樓301號舖）",
+        "sub": "Tsuen Wan · Shop 301-302, Level 3, Tsuen Wan Plaza",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣大壩街荃灣廣場"
+      },
+      {
+        "name": "Sushiro — Tseung Kwan O (The LOHAS)",
+        "zh": "壽司郎（將軍澳康城路1號The LOHAS康城商場）",
+        "sub": "Tseung Kwan O · The LOHAS, 1 Lohas Park Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳康城路The LOHAS商場"
+      },
+      {
+        "name": "Sushiro — Tuen Mun (Tuen Mun Town Plaza Phase 1)",
+        "zh": "壽司郎（屯門屯順街1號屯門市廣場一期2樓）",
+        "sub": "Tuen Mun · 2/F, Tuen Mun Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去屯門屯順街屯門市廣場"
+      }
+    ]
+  },
+  {
+    "name": "Café de Coral (大家樂 — Local HK Fast Food)",
+    "zh": "大家樂",
+    "sub": "8 Key Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Café de Coral — Central (100 Queen's Road Central)",
+        "zh": "大家樂（中環皇后大道中100號地庫）",
+        "sub": "Central · Basement, 100 Queen's Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中100號"
+      },
+      {
+        "name": "Café de Coral — Admiralty (Queensway Plaza)",
+        "zh": "大家樂（金鐘道93號金鐘廊1樓）",
+        "sub": "Admiralty · 1/F, Queensway Plaza, 93 Queensway",
+        "taxi": "Urban Red",
+        "note": "唔該去金鐘道金鐘廊"
+      },
+      {
+        "name": "Café de Coral — Wan Chai (139-147 Hennessy Road)",
+        "zh": "大家樂（灣仔軒尼詩道139-147號中國海外大廈1樓）",
+        "sub": "Wan Chai · 1/F, China Overseas Bldg, 139 Hennessy Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔軒尼詩道139號"
+      },
+      {
+        "name": "Café de Coral — Causeway Bay (500 Hennessy Rd / Hysan Area)",
+        "zh": "大家樂（銅鑼灣駱克道491-499號京都廣場地庫）",
+        "sub": "Causeway Bay · Basement, Kyoto Plaza, 491 Lockhart Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣駱克道京都廣場"
+      },
+      {
+        "name": "Café de Coral — Tsim Sha Tsui (Star House / Star Ferry)",
+        "zh": "大家樂（尖沙咀梳士巴利道3號星光行1樓）",
+        "sub": "Tsim Sha Tsui · 1/F, Star House, 3 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭星光行"
+      },
+      {
+        "name": "Café de Coral — Tsim Sha Tsui (33-35 Chatham Road South)",
+        "zh": "大家樂（尖沙咀漆咸道南33-35號友聯大廈1樓）",
+        "sub": "Tsim Sha Tsui · 1/F, 33-35 Chatham Road South",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀漆咸道南33號"
+      },
+      {
+        "name": "Café de Coral — Mong Kok (628 Nathan Rd / King Wah Centre)",
+        "zh": "大家樂（旺角彌敦道628號瓊華中心）",
+        "sub": "Mong Kok · King Wah Centre, 628 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角彌敦道瓊華中心"
+      },
+      {
+        "name": "Café de Coral — Hong Kong International Airport (Terminal 1)",
+        "zh": "大家樂（香港國際機場一號客運大樓接機大堂5樓）",
+        "sub": "Chek Lap Kok · Arrivals Hall, Level 5, Terminal 1",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓"
+      }
+    ]
+  },
+  {
+    "name": "Starbucks Hong Kong (星巴克 — Iconic & Concept Stores)",
+    "zh": "Starbucks 星巴克",
+    "sub": "8 Iconic Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Starbucks — Central Duddell Street (Retro Bing Sutt Concept)",
+        "zh": "Starbucks 星巴克（中環都爹利街13號樂成行地庫復古冰室）",
+        "sub": "Central · Basement, 13 Duddell Street (Gas Lamps)",
+        "taxi": "Urban Red",
+        "note": "唔該去中環都爹利街13號星巴克"
+      },
+      {
+        "name": "Starbucks — Central (ifc mall)",
+        "zh": "Starbucks 星巴克（中環國際金融中心商場2樓2097號舖）",
+        "sub": "Central · Shop 2097, Level 2, ifc mall, 8 Finance St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環金融街國際金融中心商場"
+      },
+      {
+        "name": "Starbucks — Causeway Bay (Lee Garden Three)",
+        "zh": "Starbucks 星巴克（銅鑼灣新寧道1號利園三期1樓）",
+        "sub": "Causeway Bay · 1/F, Lee Garden Three, 1 Sunning Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣新寧道利園三期"
+      },
+      {
+        "name": "Starbucks — Tsim Sha Tsui (Star Ferry Pier)",
+        "zh": "Starbucks 星巴克（尖沙咀天星碼頭KP-01號舖）",
+        "sub": "Tsim Sha Tsui · Shop KP-01, Star Ferry Pier",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭"
+      },
+      {
+        "name": "Starbucks — Tsim Sha Tsui (Harbour City Ocean Centre)",
+        "zh": "Starbucks 星巴克（尖沙咀海港城海洋中心2樓）",
+        "sub": "Tsim Sha Tsui · Level 2, Ocean Centre, Harbour City",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道海港城"
+      },
+      {
+        "name": "Starbucks — Mong Kok (Sai Yee Street — Cinema/Art Concept)",
+        "zh": "Starbucks 星巴克（旺角洗衣街89-91號偉基樓1樓及2樓）",
+        "sub": "Mong Kok · 1/F & 2/F, 89-91 Sai Yee Street",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角洗衣街89號星巴克"
+      },
+      {
+        "name": "Starbucks — Ngong Ping Village (Lantau Big Buddha)",
+        "zh": "Starbucks 星巴克（大嶼山昂坪市集5號舖）",
+        "sub": "Ngong Ping · Shop 5, Ngong Ping Village, Lantau",
+        "taxi": "Lantau Blue",
+        "note": "唔該去昂坪天壇大佛寶蓮禪寺"
+      },
+      {
+        "name": "Starbucks — Hong Kong International Airport (Terminal 1)",
+        "zh": "Starbucks 星巴克（香港國際機場一號客運大樓離境大堂7樓）",
+        "sub": "Chek Lap Kok · Departures Hall, Level 7, Terminal 1",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓離境大堂"
+      }
+    ]
+  },
+  {
     "name": "Bakehouse (Sourdough Egg Tarts & Bakery)",
     "zh": "Bakehouse 烘焙店",
     "sub": "9 Hong Kong Outlets · Tap to Choose Branch",
@@ -6243,5 +7110,85 @@
     "cat": "Venues & Campuses",
     "taxi": "Red / Green",
     "note": "唔該去清水灣大坳門路清水灣鄉村俱樂部"
+  },
+  {
+    "name": "Kai Tak Mall 1 & 2 (Kai Tak Sports Park)",
+    "zh": "啟德零售館（啟德體育園）",
+    "sub": "Kai Tak · 38-39 Shing Kai Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去啟德承啟道啟德體育園啟德零售館"
+  },
+  {
+    "name": "MCP Central & MCP Discovery (Metro City Plaza)",
+    "zh": "新都城中心二期及三期（寶琳站）",
+    "sub": "Tseung Kwan O · 8 Yan King Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去將軍澳欣景路新都城中心二期"
+  },
+  {
+    "name": "LAFORET (Causeway Bay)",
+    "zh": "LAFORET 東角（銅鑼灣東角道24-26號）",
+    "sub": "Causeway Bay · 24-26 East Point Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣東角道LAFORET"
+  },
+  {
+    "name": "Causeway Bay Plaza 1 & 2",
+    "zh": "銅鑼灣廣場一期 / 二期",
+    "sub": "Causeway Bay · 489 Hennessy Rd / 463 Lockhart Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去銅鑼灣軒尼詩道銅鑼灣廣場一期"
+  },
+  {
+    "name": "Star House (Tsim Sha Tsui Star Ferry)",
+    "zh": "星光行（尖沙咀梳士巴利道3號）",
+    "sub": "Tsim Sha Tsui · 3 Salisbury Rd",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去尖沙咀梳士巴利道星光行"
+  },
+  {
+    "name": "Infinitus Plaza (Sheung Wan)",
+    "zh": "無限極廣場（上環德輔道中199號）",
+    "sub": "Sheung Wan · 199 Des Voeux Rd Central",
+    "cat": "Malls",
+    "taxi": "Urban Red",
+    "note": "唔該去上環德輔道中無限極廣場"
+  },
+  {
+    "name": "Luk Yeung Galleria (Tsuen Wan)",
+    "zh": "綠楊坊（荃灣蕙荃路22-66號）",
+    "sub": "Tsuen Wan · 22-66 Wai Tsuen Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去荃灣蕙荃路綠楊坊"
+  },
+  {
+    "name": "Trend Plaza (Tuen Mun)",
+    "zh": "屯門時代廣場（屯隆街2號）",
+    "sub": "Tuen Mun · 2 Tuen Lung St",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去屯門屯隆街屯門時代廣場"
+  },
+  {
+    "name": "Yuen Long Plaza",
+    "zh": "元朗廣場（青山公路元朗段249號）",
+    "sub": "Yuen Long · 249 Castle Peak Rd",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去元朗青山公路元朗廣場"
+  },
+  {
+    "name": "TKO Gateway & TKO Plaza (Tseung Kwan O)",
+    "zh": "TKO Gateway / 將軍澳廣場",
+    "sub": "Tseung Kwan O · Hang Hau / TKO Station",
+    "cat": "Malls",
+    "taxi": "Red / Green",
+    "note": "唔該去將軍澳唐德街將軍澳廣場"
   }
 ]
