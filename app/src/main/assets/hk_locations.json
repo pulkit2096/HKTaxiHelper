@@ -1,5 +1,1090 @@
 [
   {
+    "name": "Bakehouse (Sourdough Egg Tarts & Bakery)",
+    "zh": "Bakehouse 烘焙店",
+    "sub": "9 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Bakehouse — Wan Chai (Flagship Bakery & Dine-in Cafe)",
+        "zh": "Bakehouse 烘焙店（灣仔大王東街14號）",
+        "sub": "Wan Chai · G/F, 14 Tai Wong Street East",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔大王東街14號Bakehouse"
+      },
+      {
+        "name": "Bakehouse — Central / SoHo (Takeaway)",
+        "zh": "Bakehouse 烘焙店（中環蘇豪士丹頓街5號）",
+        "sub": "Central / SoHo · G/F, 5 Staunton Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環士丹頓街5號Bakehouse"
+      },
+      {
+        "name": "Bakehouse — Causeway Bay (Takeaway)",
+        "zh": "Bakehouse 烘焙店（銅鑼灣啟超道16號）",
+        "sub": "Causeway Bay · G/F, 16 Kai Chiu Road",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣啟超道16號Bakehouse"
+      },
+      {
+        "name": "Bakehouse — Tsim Sha Tsui (Takeaway)",
+        "zh": "Bakehouse 烘焙店（尖沙咀漢口道44號）",
+        "sub": "Tsim Sha Tsui · G/F, 44 Hankow Road",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀漢口道44號Bakehouse"
+      },
+      {
+        "name": "Bakehouse — Tung Chung (Citygate Outlets)",
+        "zh": "Bakehouse 烘焙店（東涌東薈城G19號舖）",
+        "sub": "Tung Chung · Shop G19, Citygate Outlets, 20 Tat Tung Rd",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      },
+      {
+        "name": "Bakehouse — Sha Tin (New Town Plaza Bakery & Cafe)",
+        "zh": "Bakehouse 烘焙店（沙田新城市廣場一期247號舖）",
+        "sub": "Sha Tin · Shop 247, Level 2, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      },
+      {
+        "name": "Bakehouse — The Peak (The Peak Tower)",
+        "zh": "Bakehouse 烘焙店（山頂凌霄閣G08號舖）",
+        "sub": "The Peak · Shop G08, G/F, The Peak Tower, 128 Peak Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂凌霄閣"
+      },
+      {
+        "name": "Bakehouse — Stanley (Stanley Main Street)",
+        "zh": "Bakehouse 烘焙店（赤柱大街116號）",
+        "sub": "Stanley · G/F, 116 Stanley Main Street",
+        "taxi": "Urban Red",
+        "note": "唔該去赤柱大街116號Bakehouse"
+      },
+      {
+        "name": "Bakehouse — Hong Kong International Airport (Terminal 1)",
+        "zh": "Bakehouse 烘焙店（香港國際機場一號客運大樓7樓）",
+        "sub": "Chek Lap Kok · 7E138, Level 7, Departures Hall, Terminal 1",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓離境大堂"
+      }
+    ]
+  },
+  {
+    "name": "Hashtag B (Flower Egg Tarts & Bakery)",
+    "zh": "Hashtag B 烘焙店",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Hashtag B — Causeway Bay (Lee Garden Road)",
+        "zh": "Hashtag B 烘焙店（銅鑼灣利園山道67號）",
+        "sub": "Causeway Bay · Shop F, G/F, 67 Lee Garden Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣利園山道67號Hashtag B"
+      },
+      {
+        "name": "Hashtag B — Tsim Sha Tsui (Hau Fook Street)",
+        "zh": "Hashtag B 烘焙店（尖沙咀厚福街49號）",
+        "sub": "Tsim Sha Tsui · Shop C, G/F, 49 Hau Fook St",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀厚福街49號Hashtag B"
+      },
+      {
+        "name": "Hashtag B — Mong Kok (Sai Yeung Choi Street South)",
+        "zh": "Hashtag B 烘焙店（旺角西洋菜南街1N號）",
+        "sub": "Mong Kok · Shop 1-3, G/F, 1N Sai Yeung Choi St South",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角西洋菜南街1N號Hashtag B"
+      },
+      {
+        "name": "Hashtag B — Quarry Bay (King's Road)",
+        "zh": "Hashtag B 烘焙店（鰂魚涌英皇道979號太古坊）",
+        "sub": "Quarry Bay · Taikoo Place / King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去鰂魚涌英皇道太古坊"
+      }
+    ]
+  },
+  {
+    "name": "Tai Cheong Bakery (Traditional Egg Tarts)",
+    "zh": "泰昌餅家",
+    "sub": "6 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Tai Cheong Bakery — Central Flagship (Lyndhurst Terrace)",
+        "zh": "泰昌餅家（中環擺花街35號總店）",
+        "sub": "Central · G/F, 35 Lyndhurst Terrace",
+        "taxi": "Urban Red",
+        "note": "唔該去中環擺花街35號泰昌餅家"
+      },
+      {
+        "name": "Tai Cheong Bakery — The Peak Tower",
+        "zh": "泰昌餅家（山頂凌霄閣P102號舖）",
+        "sub": "The Peak · Shop P102, Level P1, The Peak Tower",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂凌霄閣"
+      },
+      {
+        "name": "Tai Cheong Bakery — The Peak Galleria",
+        "zh": "泰昌餅家（山頂廣場206A號舖）",
+        "sub": "The Peak · Shop 206A, Level 2, The Peak Galleria",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂廣場"
+      },
+      {
+        "name": "Tai Cheong Bakery — Tsing Yi MTR Station",
+        "zh": "泰昌餅家（青衣港鐵站1樓TSY 54號舖）",
+        "sub": "Tsing Yi · Shop TSY 54, 1/F, MTR Tsing Yi Station",
+        "taxi": "Red / Green",
+        "note": "唔該去青衣港鐵站"
+      },
+      {
+        "name": "Tai Cheong Bakery — Tseung Kwan O (MCP Central)",
+        "zh": "泰昌餅家（將軍澳新都城中心二期UG053號舖）",
+        "sub": "Tseung Kwan O · Shop UG053, MCP Central",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳欣景路新都城中心二期"
+      },
+      {
+        "name": "Tai Cheong Bakery — Tseung Kwan O (Nan Fung Plaza)",
+        "zh": "泰昌餅家（將軍澳坑口南豐廣場R-3號舖）",
+        "sub": "Hang Hau · Shop R-3, L1, Nan Fung Plaza",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳培成路南豐廣場"
+      }
+    ]
+  },
+  {
+    "name": "Tim Ho Wan (Michelin Dim Sum)",
+    "zh": "添好運點心專門店",
+    "sub": "14 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Tim Ho Wan — Sham Shui Po Original (Fuk Wing Street)",
+        "zh": "添好運點心專門店（深水埗福榮街9-11號總店）",
+        "sub": "Sham Shui Po · G/F, 9-11 Fuk Wing Street",
+        "taxi": "Urban Red",
+        "note": "唔該去深水埗福榮街9號添好運"
+      },
+      {
+        "name": "Tim Ho Wan — Central (Hong Kong MTR Station)",
+        "zh": "添好運點心專門店（中環香港站L1樓12A號舖）",
+        "sub": "Central · Shop 12A, Level 1, MTR Hong Kong Station",
+        "taxi": "Urban Red",
+        "note": "唔該去中環機場快綫香港站"
+      },
+      {
+        "name": "Tim Ho Wan — Causeway Bay (Lee Garden Two)",
+        "zh": "添好運點心專門店（銅鑼灣利園二期LG02號舖）",
+        "sub": "Causeway Bay · Shop LG02, Lee Garden Two, 28 Yun Ping Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣恩平道利園二期"
+      },
+      {
+        "name": "Tim Ho Wan — Taikoo Shing (Cityplaza Area)",
+        "zh": "添好運點心專門店（太古城道26號漢宮大廈）",
+        "sub": "Tai Koo · Shop G410, 26 Taikoo Shing Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去太古城道26號漢宮大廈"
+      },
+      {
+        "name": "Tim Ho Wan — Tsim Sha Tsui (K11 Art Mall)",
+        "zh": "添好運點心專門店（尖沙咀K11購物藝術館119號舖）",
+        "sub": "Tsim Sha Tsui · Shop 119, Level 1, K11 Art Mall, 18 Hanoi Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀河內道K11購物藝術館"
+      },
+      {
+        "name": "Tim Ho Wan — West Kowloon High Speed Rail Station",
+        "zh": "添好運點心專門店（香港西九龍高鐵站B1M層）",
+        "sub": "West Kowloon · Shop B1M, West Kowloon Station",
+        "taxi": "Urban Red",
+        "note": "唔該去西九龍高鐵站落客區"
+      },
+      {
+        "name": "Tim Ho Wan — Tai Kok Tsui (Olympian City 2)",
+        "zh": "添好運點心專門店（大角咀奧海城二期G72號舖）",
+        "sub": "Tai Kok Tsui · Shop G72, G/F, Olympian City 2, 18 Hoi Ting Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去大角咀海庭道奧海城二期"
+      },
+      {
+        "name": "Tim Ho Wan — San Po Kong (Mikiki)",
+        "zh": "添好運點心專門店（新蒲崗Mikiki商場G11號舖）",
+        "sub": "San Po Kong · Shop G11, Mikiki, 638 Prince Edward Rd East",
+        "taxi": "Urban Red",
+        "note": "唔該去新蒲崗太子道東Mikiki商場"
+      },
+      {
+        "name": "Tim Ho Wan — Tung Chung (Citygate Outlets)",
+        "zh": "添好運點心專門店（東涌東薈城3樓332號舖）",
+        "sub": "Tung Chung · Shop 332, 3/F, Citygate Outlets, 20 Tat Tung Rd",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      },
+      {
+        "name": "Tim Ho Wan — Sha Tin (New Town Plaza Phase 1)",
+        "zh": "添好運點心專門店（沙田新城市廣場一期4樓455號舖）",
+        "sub": "Sha Tin · Shop 455, 4/F, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      },
+      {
+        "name": "Tim Ho Wan — Tseung Kwan O (MCP Central)",
+        "zh": "添好運點心專門店（將軍澳新都城中心二期地下603號舖）",
+        "sub": "Tseung Kwan O · Shop 603, G/F, MCP Central",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳欣景路新都城中心二期"
+      },
+      {
+        "name": "Tim Ho Wan — Tsuen Wan (Tsuen Wan Plaza)",
+        "zh": "添好運點心專門店（荃灣廣場2樓245號舖）",
+        "sub": "Tsuen Wan · Shop 245, Level 2, Tsuen Wan Plaza, 4-30 Tai Pa St",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣大壩街荃灣廣場"
+      },
+      {
+        "name": "Tim Ho Wan — Yuen Long (YOHO MALL I)",
+        "zh": "添好運點心專門店（元朗形點I 2樓2023號舖）",
+        "sub": "Yuen Long · Shop 2023, Level 2, YOHO MALL I, 9 Long Yat Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去元朗朗日路YOHO MALL一期"
+      },
+      {
+        "name": "Tim Ho Wan — Tuen Mun (Tuen Mun Town Plaza)",
+        "zh": "添好運點心專門店（屯門市廣場一期1樓1101號舖）",
+        "sub": "Tuen Mun · Shop 1101, 1/F, Tuen Mun Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去屯門屯順街屯門市廣場"
+      }
+    ]
+  },
+  {
+    "name": "% Arabica Coffee",
+    "zh": "% Arabica 咖啡",
+    "sub": "15 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "% Arabica — Tsim Sha Tsui (Star Ferry Pier)",
+        "zh": "% Arabica 咖啡（尖沙咀天星碼頭KP-41號舖）",
+        "sub": "Tsim Sha Tsui · Shop KP-41, Star Ferry Pier",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭"
+      },
+      {
+        "name": "% Arabica — Tsim Sha Tsui (K11 MUSEA)",
+        "zh": "% Arabica 咖啡（尖沙咀K11 MUSEA地下Kiosk 06）",
+        "sub": "Tsim Sha Tsui · Kiosk 06, G/F, K11 MUSEA, 18 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀梳士巴利道K11 MUSEA"
+      },
+      {
+        "name": "% Arabica — Kennedy Town (Waterfront Davis Street)",
+        "zh": "% Arabica 咖啡（堅尼地城爹核士街1號海傍）",
+        "sub": "Kennedy Town · Shop 4, G/F, 1 Davis Street",
+        "taxi": "Urban Red",
+        "note": "唔該去堅尼地城爹核士街1號海傍"
+      },
+      {
+        "name": "% Arabica — Central (ifc mall)",
+        "zh": "% Arabica 咖啡（中環國際金融中心商場1樓1050號舖）",
+        "sub": "Central · Shop 1050, Level 1, ifc mall, 1 Harbour View St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環金融街國際金融中心商場"
+      },
+      {
+        "name": "% Arabica — Central (The Henderson)",
+        "zh": "% Arabica 咖啡（中環美利道2號The Henderson 3樓）",
+        "sub": "Central · 3/F, The Henderson, 2 Murray Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去中環美利道2號The Henderson"
+      },
+      {
+        "name": "% Arabica — Central (Alexandra House)",
+        "zh": "% Arabica 咖啡（中環遮打道歷山大廈1樓103號舖）",
+        "sub": "Central · Shop 103, 1/F, Alexandra House, 18 Chater Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去中環遮打道歷山大廈"
+      },
+      {
+        "name": "% Arabica — Central (Entertainment Building)",
+        "zh": "% Arabica 咖啡（中環皇后大道中30號娛樂行地下）",
+        "sub": "Central · G/F, Entertainment Building, 30 Queen's Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中娛樂行"
+      },
+      {
+        "name": "% Arabica — Central (Three Garden Road)",
+        "zh": "% Arabica 咖啡（中環花園道3號LG樓3B號舖）",
+        "sub": "Central · Shop 3B, LG/F, Three Garden Road",
+        "taxi": "Urban Red",
+        "note": "唔該去中環花園道3號"
+      },
+      {
+        "name": "% Arabica — Causeway Bay (Hysan Place)",
+        "zh": "% Arabica 咖啡（銅鑼灣希慎廣場B1層B114號舖）",
+        "sub": "Causeway Bay · Shop B114, B1/F, Hysan Place, 500 Hennessy Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣軒尼詩道希慎廣場"
+      },
+      {
+        "name": "% Arabica — Quarry Bay (Monster Building / Yick Fat)",
+        "zh": "% Arabica 咖啡（鰂魚涌英皇道1048號益發大廈地下）",
+        "sub": "Quarry Bay · Shop 3, G/F, Yick Fat Building, 1048 King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去鰂魚涌英皇道益昌大廈怪獸大廈"
+      },
+      {
+        "name": "% Arabica — Quarry Bay (K11 ATELIER King's Road)",
+        "zh": "% Arabica 咖啡（鰂魚涌英皇道728號K11 ATELIER地下）",
+        "sub": "Quarry Bay · Shop G01, G/F, K11 ATELIER, 728 King's Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去鰂魚涌英皇道728號K11 ATELIER"
+      },
+      {
+        "name": "% Arabica — The Peak (The Peak Tower)",
+        "zh": "% Arabica 咖啡（山頂凌霄閣地下G17號舖）",
+        "sub": "The Peak · Shop G17, G/F, The Peak Tower, 128 Peak Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道山頂凌霄閣"
+      },
+      {
+        "name": "% Arabica — Repulse Bay (The Pulse)",
+        "zh": "% Arabica 咖啡（淺水灣海灘道The Pulse 2樓205號舖）",
+        "sub": "Repulse Bay · Shop 205, 2/F, The Pulse, 28 Beach Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去淺水灣海灘道The Pulse"
+      },
+      {
+        "name": "% Arabica — Kai Tak (AIRSIDE)",
+        "zh": "% Arabica 咖啡（啟德AIRSIDE地下G013號舖）",
+        "sub": "Kai Tak · Shop G013, G/F, AIRSIDE, 2 Concorde Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去啟德協調道AIRSIDE商場"
+      },
+      {
+        "name": "% Arabica — Tsuen Wan (The Mills)",
+        "zh": "% Arabica 咖啡（荃灣白田壩街南豐紗廠地下G012號舖）",
+        "sub": "Tsuen Wan · Shop G012, G/F, The Mills, Pak Tin Par St",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣白田壩街南豐紗廠"
+      }
+    ]
+  },
+  {
+    "name": "Blue Bottle Coffee",
+    "zh": "Blue Bottle 藍瓶咖啡",
+    "sub": "5 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Blue Bottle Coffee — Central Flagship (Lyndhurst Terrace)",
+        "zh": "Blue Bottle 藍瓶咖啡（中環擺花街38-42號）",
+        "sub": "Central · G/F & 1/F, 38-42 Lyndhurst Terrace",
+        "taxi": "Urban Red",
+        "note": "唔該去中環擺花街38號Blue Bottle咖啡"
+      },
+      {
+        "name": "Blue Bottle Coffee — Central (ifc mall)",
+        "zh": "Blue Bottle 藍瓶咖啡（中環國際金融中心商場3樓3077號舖）",
+        "sub": "Central · Shop 3077, Level 3, ifc mall, 8 Finance St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環金融街國際金融中心商場"
+      },
+      {
+        "name": "Blue Bottle Coffee — Wan Chai (St. Francis Street)",
+        "zh": "Blue Bottle 藍瓶咖啡（灣仔聖佛蘭士街15號）",
+        "sub": "Wan Chai · G/F, 15 St. Francis Street (Starstreet)",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔聖佛蘭士街15號Blue Bottle咖啡"
+      },
+      {
+        "name": "Blue Bottle Coffee — Causeway Bay (Festival Walk / Times Square Area)",
+        "zh": "Blue Bottle 藍瓶咖啡（銅鑼灣白沙道22號）",
+        "sub": "Causeway Bay · 22 Pak Sha Road",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣白沙道22號Blue Bottle咖啡"
+      },
+      {
+        "name": "Blue Bottle Coffee — Kowloon Tong (Festival Walk)",
+        "zh": "Blue Bottle 藍瓶咖啡（九龍塘又一城LG2樓）",
+        "sub": "Kowloon Tong · LG2, Festival Walk, 80 Tat Chee Ave",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍塘達之路又一城"
+      }
+    ]
+  },
+  {
+    "name": "NOC Coffee Co.",
+    "zh": "NOC 咖啡店",
+    "sub": "8 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "NOC Coffee Co. — Central (Gough Street)",
+        "zh": "NOC 咖啡店（中環歌賦街24號）",
+        "sub": "Central · G/F, 24 Gough Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環歌賦街24號NOC咖啡店"
+      },
+      {
+        "name": "NOC Coffee Co. — Central (Des Voeux Road Central)",
+        "zh": "NOC 咖啡店（中環德輔道中237號）",
+        "sub": "Central · Shop A, G/F, 237 Des Voeux Rd Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環德輔道中237號"
+      },
+      {
+        "name": "NOC Coffee Co. — Sai Ying Pun (Des Voeux Road West Roastery)",
+        "zh": "NOC 咖啡店（西營盤德輔道西321號烘焙旗艦店）",
+        "sub": "Sai Ying Pun · Shop 4, G/F, 321 Des Voeux Rd West",
+        "taxi": "Urban Red",
+        "note": "唔該去西營盤德輔道西321號"
+      },
+      {
+        "name": "NOC Coffee Co. — Causeway Bay (Lee Garden Three)",
+        "zh": "NOC 咖啡店（銅鑼灣利園三期G23號舖）",
+        "sub": "Causeway Bay · Shop G23, G/F, Lee Garden Three",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣新寧道利園三期"
+      },
+      {
+        "name": "NOC Coffee Co. — Taikoo Shing (Cityplaza)",
+        "zh": "NOC 咖啡店（太古城中心地下005號舖）",
+        "sub": "Tai Koo · Shop 005, G/F, Cityplaza, 18 Taikoo Shing Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去太古城道太古城中心"
+      },
+      {
+        "name": "NOC Coffee Co. — Tsim Sha Tsui East (Empire Centre)",
+        "zh": "NOC 咖啡店（尖沙咀東麼地道68號帝國中心地下）",
+        "sub": "Tsim Sha Tsui East · G/F, Empire Centre, 68 Mody Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀東麼地道帝國中心"
+      },
+      {
+        "name": "NOC Coffee Co. — Hung Hom (Whampoa Garden)",
+        "zh": "NOC 咖啡店（紅磡黃埔天地百合苑地下）",
+        "sub": "Whampoa · G/F, Lily Mansions, Whampoa Garden",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡黃埔花園百合苑"
+      },
+      {
+        "name": "NOC Coffee Co. — Tseung Kwan O (Tseung Kwan O Plaza)",
+        "zh": "NOC 咖啡店（將軍澳廣場1樓）",
+        "sub": "Tseung Kwan O · 1/F, Tseung Kwan O Plaza, 1 Tong Tak St",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳唐德街將軍澳廣場"
+      }
+    ]
+  },
+  {
+    "name": "Fineprint (Specialty Coffee & Brunch)",
+    "zh": "Fineprint 咖啡店",
+    "sub": "5 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Fineprint — Central / SoHo (Peel Street)",
+        "zh": "Fineprint 咖啡店（中環卑利街38號）",
+        "sub": "Central / SoHo · G/F, 38 Peel Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環卑利街38號Fineprint"
+      },
+      {
+        "name": "Fineprint — Central (Three Exchange Square)",
+        "zh": "Fineprint 咖啡店（中環交易廣場第三座1樓）",
+        "sub": "Central · 1/F, Three Exchange Square, 8 Connaught Place",
+        "taxi": "Urban Red",
+        "note": "唔該去中環交易廣場第三座"
+      },
+      {
+        "name": "Fineprint — Sai Ying Pun (Second Street)",
+        "zh": "Fineprint 咖啡店（西營盤第二街14號）",
+        "sub": "Sai Ying Pun · G/F, 14 Second Street",
+        "taxi": "Urban Red",
+        "note": "唔該去西營盤第二街14號Fineprint"
+      },
+      {
+        "name": "Fineprint — Shek Tong Tsui / HKU (South Lane)",
+        "zh": "Fineprint 咖啡店（石塘咀南里12號）",
+        "sub": "Shek Tong Tsui · G/F, 12 South Lane",
+        "taxi": "Urban Red",
+        "note": "唔該去石塘咀南里12號Fineprint"
+      },
+      {
+        "name": "Fineprint — Tai Hang (Lily Street)",
+        "zh": "Fineprint 咖啡店（大坑蓮花街1號）",
+        "sub": "Tai Hang · G/F, 1 Lily Street",
+        "taxi": "Urban Red",
+        "note": "唔該去大坑蓮花街1號Fineprint"
+      }
+    ]
+  },
+  {
+    "name": "Halfway Coffee (半路咖啡)",
+    "zh": "Halfway Coffee 半路咖啡",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Halfway Coffee — Sheung Wan (Upper Lascar Row / Cat Street)",
+        "zh": "Halfway Coffee 半路咖啡（上環摩羅上街26號）",
+        "sub": "Sheung Wan · G/F, 26 Upper Lascar Row (Cat Street)",
+        "taxi": "Urban Red",
+        "note": "唔該去上環摩羅上街26號半路咖啡"
+      },
+      {
+        "name": "Halfway Coffee — Sheung Wan (Tung Street)",
+        "zh": "Halfway Coffee 半路咖啡（上環東街12號）",
+        "sub": "Sheung Wan · G/F, 12 Tung Street",
+        "taxi": "Urban Red",
+        "note": "唔該去上環東街12號半路咖啡"
+      },
+      {
+        "name": "Halfway Coffee — Mong Kok (Soy Street)",
+        "zh": "Halfway Coffee 半路咖啡（旺角豉油街6號）",
+        "sub": "Mong Kok · G/F, 6 Soy Street",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角豉油街6號半路咖啡"
+      },
+      {
+        "name": "Halfway Coffee — The Peak (Peak Road)",
+        "zh": "Halfway Coffee 半路咖啡（山頂道100號）",
+        "sub": "The Peak · Shop 3, LG/F, 100 Peak Road",
+        "taxi": "Urban Red",
+        "note": "唔該去山頂道100號"
+      }
+    ]
+  },
+  {
+    "name": "The Cupping Room (Specialty Coffee)",
+    "zh": "Cupping Room 精品咖啡",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "The Cupping Room — Central (Cochrane Street)",
+        "zh": "Cupping Room 精品咖啡（中環閣麟街18號）",
+        "sub": "Central · LG/F, 18 Cochrane Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環閣麟街18號Cupping Room"
+      },
+      {
+        "name": "The Cupping Room — Sheung Wan (Po Hing Fong Roastery)",
+        "zh": "Cupping Room 精品咖啡（上環普慶坊62號）",
+        "sub": "Sheung Wan · 62-72 Po Hing Fong",
+        "taxi": "Urban Red",
+        "note": "唔該去上環普慶坊62號"
+      },
+      {
+        "name": "The Cupping Room — Tsim Sha Tsui (Harbour City Ocean Centre)",
+        "zh": "Cupping Room 精品咖啡（尖沙咀海港城海洋中心3樓309號舖）",
+        "sub": "Tsim Sha Tsui · Shop 309, Level 3, Ocean Centre, Harbour City",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道海港城海洋中心"
+      },
+      {
+        "name": "The Cupping Room — Causeway Bay (Lee Garden One)",
+        "zh": "Cupping Room 精品咖啡（銅鑼灣利園一期）",
+        "sub": "Causeway Bay · Lee Garden One, 33 Hysan Ave",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣希慎道利園一期"
+      }
+    ]
+  },
+  {
+    "name": "Elephant Grounds (Coffee & Brunch)",
+    "zh": "Elephant Grounds 咖啡店",
+    "sub": "5 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Elephant Grounds — Wan Chai (Starstreet / Wing Fung St)",
+        "zh": "Elephant Grounds 咖啡店（灣仔永豐街8號星街小區）",
+        "sub": "Wan Chai · 8 Wing Fung Street, Starstreet",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔永豐街8號Elephant Grounds"
+      },
+      {
+        "name": "Elephant Grounds — Central (Gough Street)",
+        "zh": "Elephant Grounds 咖啡店（中環歌賦街11號）",
+        "sub": "Central · 11 Gough Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環歌賦街11號"
+      },
+      {
+        "name": "Elephant Grounds — Causeway Bay (Fashion Walk)",
+        "zh": "Elephant Grounds 咖啡店（銅鑼灣百德新街Fashion Walk）",
+        "sub": "Causeway Bay · Shop C, G/F, 42-48 Paterson St",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣百德新街Fashion Walk"
+      },
+      {
+        "name": "Elephant Grounds — Tsim Sha Tsui (K11 MUSEA)",
+        "zh": "Elephant Grounds 咖啡店（尖沙咀K11 MUSEA 7樓）",
+        "sub": "Tsim Sha Tsui · Shop 705, 7/F, K11 MUSEA, 18 Salisbury Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀梳士巴利道K11 MUSEA"
+      },
+      {
+        "name": "Elephant Grounds — Mid-Levels (Caine Road)",
+        "zh": "Elephant Grounds 咖啡店（半山堅道61號）",
+        "sub": "Mid-Levels · 61 Caine Road",
+        "taxi": "Urban Red",
+        "note": "唔該去半山堅道61號"
+      }
+    ]
+  },
+  {
+    "name": "Yee Shun Milk Company (港澳義順牛奶公司)",
+    "zh": "港澳義順牛奶公司",
+    "sub": "3 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Yee Shun Milk Company — Jordan (Pilkem Street)",
+        "zh": "港澳義順牛奶公司（佐敦庇利金街63號）",
+        "sub": "Jordan · G/F, 63 Pilkem Street",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦庇利金街63號義順牛奶公司"
+      },
+      {
+        "name": "Yee Shun Milk Company — Causeway Bay (Lockhart Road)",
+        "zh": "港澳義順牛奶公司（銅鑼灣駱克道506號）",
+        "sub": "Causeway Bay · G/F, 506 Lockhart Road",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣駱克道506號義順牛奶公司"
+      },
+      {
+        "name": "Yee Shun Milk Company — Prince Edward (Sai Yeung Choi St South)",
+        "zh": "港澳義順牛奶公司（太子西洋菜南街246號）",
+        "sub": "Prince Edward · G/F, 246 Sai Yeung Choi St South",
+        "taxi": "Urban Red",
+        "note": "唔該去太子西洋菜南街246號義順牛奶公司"
+      }
+    ]
+  },
+  {
+    "name": "Mammy Pancake (媽咪雞蛋仔 — Michelin Egg Waffles)",
+    "zh": "媽咪雞蛋仔",
+    "sub": "6 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Mammy Pancake — Tsim Sha Tsui (Carnarvon Road)",
+        "zh": "媽咪雞蛋仔（尖沙咀加拿分道8-12E號）",
+        "sub": "Tsim Sha Tsui · Shop 1, G/F, 8-12E Carnarvon Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加拿分道媽咪雞蛋仔"
+      },
+      {
+        "name": "Mammy Pancake — Tsim Sha Tsui (Star Ferry Pier Flagship)",
+        "zh": "媽咪雞蛋仔（尖沙咀天星碼頭KP-13號舖）",
+        "sub": "Tsim Sha Tsui · Shop KP-13, Star Ferry Pier",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀天星碼頭"
+      },
+      {
+        "name": "Mammy Pancake — Causeway Bay (Haven Street)",
+        "zh": "媽咪雞蛋仔（銅鑼灣希雲街1-5號）",
+        "sub": "Causeway Bay · Shop 17, G/F, 1-5 Haven St",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣希雲街媽咪雞蛋仔"
+      },
+      {
+        "name": "Mammy Pancake — Wan Chai (Queen's Road East)",
+        "zh": "媽咪雞蛋仔（灣仔皇后大道東183號合和中心）",
+        "sub": "Wan Chai · Hopewell Centre, 183 Queen's Rd East",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔皇后大道東合和中心"
+      },
+      {
+        "name": "Mammy Pancake — Mong Kok (Kwong Wa Street)",
+        "zh": "媽咪雞蛋仔（旺角廣華街1號）",
+        "sub": "Mong Kok · Shop 23, G/F, 1 Kwong Wa St",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角廣華街1號"
+      },
+      {
+        "name": "Mammy Pancake — Hung Hom (Main Flagship)",
+        "zh": "媽咪雞蛋仔（紅磡民泰街36號總店）",
+        "sub": "Hung Hom · Shop K1B, G/F, 36 Man Tai St",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡民泰街36號"
+      }
+    ]
+  },
+  {
+    "name": "Ichiran Ramen (一蘭拉麵)",
+    "zh": "一蘭拉麵",
+    "sub": "3 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Ichiran Ramen — Causeway Bay (Jaffe Road)",
+        "zh": "一蘭拉麵（銅鑼灣謝斐道440號）",
+        "sub": "Causeway Bay · Shop F-I, G/F, 440 Jaffe Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣謝斐道440號一蘭拉麵"
+      },
+      {
+        "name": "Ichiran Ramen — Tsim Sha Tsui (Minden Avenue)",
+        "zh": "一蘭拉麵（尖沙咀棉登徑8號地庫）",
+        "sub": "Tsim Sha Tsui · Basement, 8 Minden Avenue",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀棉登徑8號一蘭拉麵"
+      },
+      {
+        "name": "Ichiran Ramen — Mong Kok (Sai Yeung Choi Street South)",
+        "zh": "一蘭拉麵（旺角西洋菜南街2W號）",
+        "sub": "Mong Kok · 2W Sai Yeung Choi Street South",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角西洋菜南街2W號一蘭拉麵"
+      }
+    ]
+  },
+  {
+    "name": "Tsui Wah Restaurant (翠華餐廳)",
+    "zh": "翠華餐廳",
+    "sub": "5 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Tsui Wah Restaurant — Central (Wellington Street)",
+        "zh": "翠華餐廳（中環威靈頓街15-19號）",
+        "sub": "Central · G/F-2/F, 15-19 Wellington St",
+        "taxi": "Urban Red",
+        "note": "唔該去中環威靈頓街15號翠華餐廳"
+      },
+      {
+        "name": "Tsui Wah Restaurant — Tsim Sha Tsui (Carnarvon Road)",
+        "zh": "翠華餐廳（尖沙咀加拿分道2號）",
+        "sub": "Tsim Sha Tsui · G/F, 2 Carnarvon Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀加拿分道2號翠華餐廳"
+      },
+      {
+        "name": "Tsui Wah Restaurant — Jordan (Pak Hoi Street)",
+        "zh": "翠華餐廳（佐敦北海街17-19號）",
+        "sub": "Jordan · G/F, 17-19 Pak Hoi St",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦北海街17號翠華餐廳"
+      },
+      {
+        "name": "Tsui Wah Restaurant — Tung Chung (Citygate Outlets)",
+        "zh": "翠華餐廳（東涌東薈城1樓101號舖）",
+        "sub": "Tung Chung · Shop 101, 1/F, Citygate Outlets",
+        "taxi": "All Taxis",
+        "note": "唔該去東涌達東路東薈城名店倉"
+      },
+      {
+        "name": "Tsui Wah Restaurant — Hong Kong International Airport (T1)",
+        "zh": "翠華餐廳（香港國際機場一號客運大樓離境大堂）",
+        "sub": "Chek Lap Kok · Terminal 1 Departures",
+        "taxi": "All Taxis",
+        "note": "唔該去香港國際機場一號客運大樓離境大堂"
+      }
+    ]
+  },
+  {
+    "name": "Din Tai Fung (鼎泰豐)",
+    "zh": "鼎泰豐",
+    "sub": "3 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Din Tai Fung — Causeway Bay (Yee Wo Street)",
+        "zh": "鼎泰豐（銅鑼灣怡和街68號）",
+        "sub": "Causeway Bay · G/F, 68 Yee Wo Street",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣怡和街68號鼎泰豐"
+      },
+      {
+        "name": "Din Tai Fung — Tsim Sha Tsui (Silvercord, Canton Road)",
+        "zh": "鼎泰豐（尖沙咀廣東道30號新港中心3樓）",
+        "sub": "Tsim Sha Tsui · Shop 306, 3/F, Silvercord, 30 Canton Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道新港中心"
+      },
+      {
+        "name": "Din Tai Fung — Sha Tin (New Town Plaza Phase 1)",
+        "zh": "鼎泰豐（沙田新城市廣場一期1樓166號舖）",
+        "sub": "Sha Tin · Shop 166, Level 1, New Town Plaza Phase 1",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場一期"
+      }
+    ]
+  },
+  {
+    "name": "DimDimSum (點點心點心專門店)",
+    "zh": "點點心點心專門店",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "DimDimSum — Mong Kok (Tung Choi Street)",
+        "zh": "點點心點心專門店（旺角通菜街112號）",
+        "sub": "Mong Kok · G/F, 112 Tung Choi Street",
+        "taxi": "Urban Red",
+        "note": "唔該去旺角通菜街112號點點心"
+      },
+      {
+        "name": "DimDimSum — Jordan (Man Ying Street)",
+        "zh": "點點心點心專門店（佐敦文英街23號）",
+        "sub": "Jordan · G/F, 23 Man Ying Street",
+        "taxi": "Urban Red",
+        "note": "唔該去佐敦文英街23號點點心"
+      },
+      {
+        "name": "DimDimSum — Wan Chai (Tin Lok Lane)",
+        "zh": "點點心點心專門店（灣仔天樂里7號）",
+        "sub": "Wan Chai · G/F, 7 Tin Lok Lane",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔天樂里7號點點心"
+      },
+      {
+        "name": "DimDimSum — Central (The Center / Queen's Rd Central)",
+        "zh": "點點心點心專門店（中環皇后大道中100號）",
+        "sub": "Central · 100 Queen's Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中100號"
+      }
+    ]
+  },
+  {
+    "name": "Cheung Hing Kee Shanghai Pan Fried Buns (祥興記生煎包)",
+    "zh": "祥興記上海生煎包",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Restaurants & Cafes",
+    "taxi": "Urban Red",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Cheung Hing Kee — Tsim Sha Tsui (Lock Road Flagship)",
+        "zh": "祥興記上海生煎包（尖沙咀樂道48號）",
+        "sub": "Tsim Sha Tsui · Shop 6A, G/F, 48 Lock Road",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀樂道48號祥興記生煎包"
+      },
+      {
+        "name": "Cheung Hing Kee — Central (Queen's Road Central)",
+        "zh": "祥興記上海生煎包（中環皇后大道中100號）",
+        "sub": "Central · 100 Queen's Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中100號"
+      },
+      {
+        "name": "Cheung Hing Kee — Wan Chai (Jaffe Road)",
+        "zh": "祥興記上海生煎包（灣仔謝斐道161號）",
+        "sub": "Wan Chai · G/F, 161 Jaffe Road",
+        "taxi": "Urban Red",
+        "note": "唔該去灣仔謝斐道161號"
+      },
+      {
+        "name": "Cheung Hing Kee — Tsuen Wan (Chuen Lung Street)",
+        "zh": "祥興記上海生煎包（荃灣川龍街13號）",
+        "sub": "Tsuen Wan · G/F, 13 Chuen Lung Street",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣川龍街13號"
+      }
+    ]
+  },
+  {
+    "name": "DON DON DONKI (Japanese Mega-Store)",
+    "zh": "DON DON DONKI 驚安之殿堂",
+    "sub": "8 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Malls",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "DON DON DONKI — Tsim Sha Tsui (Mira Place 2)",
+        "zh": "DON DON DONKI 驚安之殿堂（尖沙咀美麗華廣場二期B1層）",
+        "sub": "Tsim Sha Tsui · B1, Mira Place 2, 118-130 Nathan Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀彌敦道美麗華廣場二期"
+      },
+      {
+        "name": "DON DON DONKI — Causeway Bay (Pearl City)",
+        "zh": "DON DON DONKI 驚安之殿堂（銅鑼灣百德新街珠城大廈）",
+        "sub": "Causeway Bay · 1/F-4/F, Pearl City, 22-36 Paterson St",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣百德新街珠城大廈"
+      },
+      {
+        "name": "DON DON DONKI — Central (100QRC)",
+        "zh": "DON DON DONKI 驚安之殿堂（中環皇后大道中100號LG層）",
+        "sub": "Central · LG/F, 100 Queen's Road Central",
+        "taxi": "Urban Red",
+        "note": "唔該去中環皇后大道中100號"
+      },
+      {
+        "name": "DON DON DONKI — Whampoa (The Whampoa)",
+        "zh": "DON DON DONKI 驚安之殿堂（紅磡黃埔天地時尚坊B1層）",
+        "sub": "Whampoa · B1, Site 2, The Whampoa, Hung Hom",
+        "taxi": "Urban Red",
+        "note": "唔該去紅磡黃埔天地時尚坊"
+      },
+      {
+        "name": "DON DON DONKI — Kowloon Bay (Amoy Plaza)",
+        "zh": "DON DON DONKI 驚安之殿堂（九龍灣淘大商場三期1樓）",
+        "sub": "Kowloon Bay · 1/F, Phase 3, Amoy Plaza, 77 Ngau Tau Kok Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍灣牛頭角道淘大商場"
+      },
+      {
+        "name": "DON DON DONKI — Diamond Hill (Plaza Hollywood)",
+        "zh": "DON DON DONKI 驚安之殿堂（鑽石山荷里活廣場1樓）",
+        "sub": "Diamond Hill · Shop 101, 1/F, Plaza Hollywood",
+        "taxi": "Urban Red",
+        "note": "唔該去鑽石山龍蟠街荷里活廣場"
+      },
+      {
+        "name": "DON DON DONKI — Tsuen Wan (OP Mall)",
+        "zh": "DON DON DONKI 驚安之殿堂（荃灣西海之戀商場2樓）",
+        "sub": "Tsuen Wan West · 2/F, OP Mall, 100 Tai Ho Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣大河道海之戀商場"
+      },
+      {
+        "name": "DON DON DONKI — Tseung Kwan O (Monterey Place)",
+        "zh": "DON DON DONKI 驚安之殿堂（將軍澳唐俊街23號Monterey Place 1樓）",
+        "sub": "Tseung Kwan O · 1/F, Monterey Place, 23 Tong Chun St",
+        "taxi": "Red / Green",
+        "note": "唔該去將軍澳唐俊街23號Monterey Place"
+      }
+    ]
+  },
+  {
+    "name": "Apple Store Hong Kong",
+    "zh": "Apple Store 蘋果專門店",
+    "sub": "6 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Malls",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "Apple Store — Central (ifc mall Flagship)",
+        "zh": "Apple Store 蘋果專門店（中環國際金融中心商場）",
+        "sub": "Central · ifc mall, 8 Finance Street",
+        "taxi": "Urban Red",
+        "note": "唔該去中環金融街國際金融中心商場"
+      },
+      {
+        "name": "Apple Store — Causeway Bay (Hysan Place)",
+        "zh": "Apple Store 蘋果專門店（銅鑼灣希慎廣場）",
+        "sub": "Causeway Bay · Hysan Place, 500 Hennessy Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣軒尼詩道希慎廣場"
+      },
+      {
+        "name": "Apple Store — Tsim Sha Tsui (Canton Road)",
+        "zh": "Apple Store 蘋果專門店（尖沙咀廣東道100號）",
+        "sub": "Tsim Sha Tsui · 100 Canton Road",
+        "taxi": "Urban Red",
+        "note": "唔該去尖沙咀廣東道100號Apple Store"
+      },
+      {
+        "name": "Apple Store — Kowloon Tong (Festival Walk)",
+        "zh": "Apple Store 蘋果專門店（九龍塘又一城）",
+        "sub": "Kowloon Tong · Festival Walk, 80 Tat Chee Ave",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍塘達之路又一城"
+      },
+      {
+        "name": "Apple Store — Kwun Tong (apm)",
+        "zh": "Apple Store 蘋果專門店（觀塘道418號apm商場）",
+        "sub": "Kwun Tong · apm, 418 Kwun Tong Road",
+        "taxi": "Urban Red",
+        "note": "唔該去觀塘道apm商場"
+      },
+      {
+        "name": "Apple Store — Sha Tin (New Town Plaza)",
+        "zh": "Apple Store 蘋果專門店（沙田新城市廣場）",
+        "sub": "Sha Tin · New Town Plaza, 18 Sha Tin Centre St",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田正街新城市廣場"
+      }
+    ]
+  },
+  {
+    "name": "IKEA Hong Kong (宜家家居)",
+    "zh": "IKEA 宜家家居",
+    "sub": "4 Hong Kong Outlets · Tap to Choose Branch",
+    "cat": "Malls",
+    "taxi": "All Taxis",
+    "note": "請先選擇分店",
+    "outlets": [
+      {
+        "name": "IKEA — Causeway Bay (The Park Lane Basement)",
+        "zh": "IKEA 宜家家居（銅鑼灣告士打道310號柏寧酒店地庫）",
+        "sub": "Causeway Bay · Basement, The Park Lane, 310 Gloucester Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去銅鑼灣告士打道柏寧酒店"
+      },
+      {
+        "name": "IKEA — Kowloon Bay (MegaBox)",
+        "zh": "IKEA 宜家家居（九龍灣宏照道38號MegaBox 4樓）",
+        "sub": "Kowloon Bay · Level 4, MegaBox, 38 Wang Chiu Rd",
+        "taxi": "Urban Red",
+        "note": "唔該去九龍灣宏照道MegaBox"
+      },
+      {
+        "name": "IKEA — Sha Tin (HomeSquare)",
+        "zh": "IKEA 宜家家居（沙田鄉事會路138號HomeSquare）",
+        "sub": "Sha Tin · L6, HomeSquare, 138 Sha Tin Rural Committee Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去沙田鄉事會路HomeSquare"
+      },
+      {
+        "name": "IKEA — Tsuen Wan (8½ / China Dyeing Building)",
+        "zh": "IKEA 宜家家居（荃灣青山公路388號8咪半3樓）",
+        "sub": "Tsuen Wan · 3/F, 8½, 388 Castle Peak Rd",
+        "taxi": "Red / Green",
+        "note": "唔該去荃灣青山公路388號8咪半"
+      }
+    ]
+  },
+  {
     "name": "Sheraton Hong Kong Tung Chung Hotel",
     "zh": "香港東涌世茂喜來登酒店",
     "sub": "Tung Chung · 9 Yi Tung Rd (Near Airport)",
@@ -3232,22 +4317,6 @@
     "note": "唔該去上水龍琛路上水廣場"
   },
   {
-    "name": "Tim Ho Wan (Sham Shui Po Main Branch)",
-    "zh": "添好運點心專門店（深水埗福榮街總店）",
-    "sub": "Sham Shui Po · Michelin Dim Sum",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去深水埗福榮街添好運"
-  },
-  {
-    "name": "Tim Ho Wan (Olympian City / West Kowloon)",
-    "zh": "添好運點心專門店（奧海城店）",
-    "sub": "Tai Kok Tsui · Dim Sum",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去大角咀奧海城二期"
-  },
-  {
     "name": "Luk Yu Tea House",
     "zh": "陸羽茶室（中環士丹利街）",
     "sub": "Central · Historic Dim Sum",
@@ -3278,14 +4347,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "Urban Red",
     "note": "唔該去太子運動場道一點心"
-  },
-  {
-    "name": "DimDimSum (Mong Kok / Jordan)",
-    "zh": "點點心點心專門店（旺角通菜街）",
-    "sub": "Mong Kok · Dim Sum",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去旺角通菜街點點心"
   },
   {
     "name": "Lung King Heen (Four Seasons Hotel)",
@@ -3352,14 +4413,6 @@
     "note": "唔該去佐敦白加士街澳洲牛奶公司"
   },
   {
-    "name": "Yee Shun Milk Company (Jordan / Causeway Bay)",
-    "zh": "港澳義順牛奶公司（佐敦庇利金街）",
-    "sub": "Jordan · Steamed Milk & Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去佐敦庇利金街義順牛奶公司"
-  },
-  {
     "name": "Kam Wah Cafe & Cake Shop",
     "zh": "金華冰廳（太子弼街）",
     "sub": "Prince Edward · Famous Pineapple Bun",
@@ -3374,14 +4427,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "Urban Red",
     "note": "唔該去中環結志街蘭芳園"
-  },
-  {
-    "name": "Tsui Wah Restaurant (Central / TST)",
-    "zh": "翠華餐廳（中環威靈頓街）",
-    "sub": "Central · Cha Chaan Teng",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環威靈頓街翠華餐廳"
   },
   {
     "name": "Capital Cafe (Wan Chai)",
@@ -3406,30 +4451,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "Urban Red",
     "note": "唔該去油麻地廟街美都餐室"
-  },
-  {
-    "name": "Tai Cheong Bakery (Central Lyndhurst Terrace)",
-    "zh": "泰昌餅家（中環擺花街總店）",
-    "sub": "Central · Famous Egg Tarts",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環擺花街泰昌餅家"
-  },
-  {
-    "name": "Bakehouse (Wan Chai / TST / Central)",
-    "zh": "Bakehouse 烘焙店（灣仔大王東街）",
-    "sub": "Wan Chai · Sourdough Egg Tarts",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去灣仔大王東街Bakehouse"
-  },
-  {
-    "name": "Hashtag B (Causeway Bay / TST)",
-    "zh": "Hashtag B 烘焙店（銅鑼灣利園山道）",
-    "sub": "Causeway Bay · Napoleon Tart",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去銅鑼灣利園山道Hashtag B"
   },
   {
     "name": "Mak's Noodle (Central Wellington St)",
@@ -3512,14 +4533,6 @@
     "note": "唔該去北角渣華道市政大廈東寶小館"
   },
   {
-    "name": "Cheung Hing Kee Shanghai Pan Fried Buns",
-    "zh": "祥興記上海生煎包（尖沙咀樂道）",
-    "sub": "Tsim Sha Tsui · Michelin Street Food",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去尖沙咀樂道祥興記生煎包"
-  },
-  {
     "name": "Kai Kai Dessert (Jordan)",
     "zh": "佳佳甜品（佐敦寧波街）",
     "sub": "Jordan · Michelin Cantonese Dessert",
@@ -3536,14 +4549,6 @@
     "note": "唔該去天后清風街甜姨姨"
   },
   {
-    "name": "Mammy Pancake (Tsim Sha Tsui / Causeway Bay)",
-    "zh": "媽咪雞蛋仔（尖沙咀加拿分道）",
-    "sub": "Tsim Sha Tsui · Michelin Egg Waffles",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去尖沙咀加拿分道媽咪雞蛋仔"
-  },
-  {
     "name": "Kung Wo Beancurd Factory",
     "zh": "公和荳品廠（深水埗北河街）",
     "sub": "Sham Shui Po · Tofu Pudding",
@@ -3558,70 +4563,6 @@
     "cat": "Restaurants & Cafes",
     "taxi": "Urban Red",
     "note": "唔該去深水埗桂林街劉森記麵家"
-  },
-  {
-    "name": "Ichiran Ramen (Causeway Bay / TST)",
-    "zh": "一蘭拉麵（銅鑼灣謝斐道）",
-    "sub": "Causeway Bay · 24hr Ramen",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去銅鑼灣謝斐道一蘭拉麵"
-  },
-  {
-    "name": "Halfway Coffee (Sheung Wan)",
-    "zh": "Halfway Coffee 半路咖啡（上環摩羅上街）",
-    "sub": "Sheung Wan · Specialty Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去上環摩羅上街半路咖啡"
-  },
-  {
-    "name": "The Cupping Room (Central / Harbour City)",
-    "zh": "Cupping Room 精品咖啡（中環閣麟街）",
-    "sub": "Central · Specialty Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環閣麟街Cupping Room"
-  },
-  {
-    "name": "Elephant Grounds (Starstreet / Causeway Bay)",
-    "zh": "Elephant Grounds 咖啡店（灣仔星街）",
-    "sub": "Wan Chai · Brunch & Coffee",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去灣仔永豐街Elephant Grounds"
-  },
-  {
-    "name": "NOC Coffee Co. (Gough Street / TST)",
-    "zh": "NOC 咖啡店（中環歌賦街）",
-    "sub": "Central · Specialty Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環歌賦街NOC咖啡店"
-  },
-  {
-    "name": "Arabica % (Star Ferry / K11 MUSEA / Kennedy Town)",
-    "zh": "% Arabica 咖啡（尖沙咀天星碼頭）",
-    "sub": "Tsim Sha Tsui · Harbourfront Coffee",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去尖沙咀天星碼頭"
-  },
-  {
-    "name": "Fineprint (SoHo / Sai Ying Pun)",
-    "zh": "Fineprint 咖啡店（中環卑利街）",
-    "sub": "Central · Australian Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環卑利街Fineprint"
-  },
-  {
-    "name": "Blue Bottle Coffee (Central Lyndhurst Terrace)",
-    "zh": "Blue Bottle 藍瓶咖啡（中環擺花街）",
-    "sub": "Central · Specialty Cafe",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去中環擺花街Blue Bottle咖啡"
   },
   {
     "name": "Ozone Bar (The Ritz-Carlton 118/F)",
@@ -4918,22 +5859,6 @@
     "cat": "Streets & Markets",
     "taxi": "Urban Red",
     "note": "唔該去油塘崇信街鯉魚門海鮮街牌坊"
-  },
-  {
-    "name": "Din Tai Fung (Causeway Bay Yee Wo St)",
-    "zh": "鼎泰豐（銅鑼灣怡和街店）",
-    "sub": "Causeway Bay · Xiao Long Bao",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去銅鑼灣怡和街68號鼎泰豐"
-  },
-  {
-    "name": "Din Tai Fung (Tsim Sha Tsui Silvercord)",
-    "zh": "鼎泰豐（尖沙咀廣東道新港中心店）",
-    "sub": "Tsim Sha Tsui · Xiao Long Bao",
-    "cat": "Restaurants & Cafes",
-    "taxi": "Urban Red",
-    "note": "唔該去尖沙咀廣東道新港中心"
   },
   {
     "name": "Lei Garden (ifc mall Central)",
